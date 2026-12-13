@@ -1,0 +1,166 @@
+/* VS FITNESS CLUB - CUSTOM HIGH-CONVERSION STYLES */
+
+/* Prevent horizontal overflow on all devices while preserving sticky header */
+html, body {
+    overflow-x: clip;
+    max-width: 100%;
+}
+
+@supports not (overflow-x: clip) {
+    html, body {
+        overflow-x: hidden;
+    }
+}
+
+/* Mobile-only comfort rules (desktop remains 100% untouched) */
+@media (max-width: 767px) {
+    html[data-device="mobile"] body {
+        -webkit-text-size-adjust: 100%;
+    }
+    html[data-device="mobile"] section {
+        overflow-x: clip;
+    }
+}
+
+/* Smooth glass and neon highlights */
+::selection {
+    background-color: #D4FF00;
+    color: #000000;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #08090C;
+}
+::-webkit-scrollbar-thumb {
+    background: #232734;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #D4FF00;
+}
+
+/* Glowing text and borders */
+.glow-volt {
+    box-shadow: 0 0 25px rgba(212, 255, 0, 0.25);
+}
+
+.glow-accent {
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.25);
+}
+
+/* Before & After Interactive Slider */
+#transformationSlider {
+    user-select: none;
+    -webkit-user-select: none;
+    position: relative;
+    cursor: ew-resize;
+}
+
+#beforeImageWrapper {
+    will-change: width;
+    transition: none;
+}
+
+#sliderHandle {
+    will-change: left;
+    transition: none;
+}
+
+/* Shimmer animation for urgency */
+@keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+.shimmer-badge {
+    background: linear-gradient(90deg, rgba(212, 255, 0, 0.1) 0%, rgba(212, 255, 0, 0.4) 50%, rgba(212, 255, 0, 0.1) 100%);
+    background-size: 200% 100%;
+    animation: shimmer 3s infinite linear;
+}
+
+/* Luxury Interactive Program Cards */
+.program-card {
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    background: radial-gradient(120% 120% at 50% 0%, #171b26 0%, #0e1017 100%);
+}
+
+.program-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px -15px rgba(212, 255, 0, 0.22), 0 0 0 1px rgba(212, 255, 0, 0.6);
+}
+
+.program-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #D4FF00, #00F0FF);
+    opacity: 0;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: all 0.4s ease;
+}
+
+.program-card:hover::after {
+    opacity: 1;
+    transform: scaleX(1);
+}
+
+/* Clean Nav Pills */
+.nav-link-pill {
+    position: relative;
+    transition: all 0.25s ease;
+}
+
+.nav-link-pill::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%) scaleX(0);
+    width: 20px;
+    height: 2px;
+    background: #D4FF00;
+    border-radius: 9999px;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+    opacity: 0;
+}
+
+.nav-link-pill:hover::after {
+    transform: translateX(-50%) scaleX(1);
+    opacity: 1;
+}
+
+/* Print Styles for Membership Passes and Invoices */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #successModal, #successModal *, #memberModal, #memberModal * {
+        visibility: visible;
+    }
+    #successModal, #memberModal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: white !important;
+        color: black !important;
+    }
+    #successModal .bg-brand-surface, #successModal .bg-brand-card,
+    #memberModal .bg-brand-surface, #memberModal .bg-brand-card {
+        background: white !important;
+        color: black !important;
+        border: 1px solid #ccc !important;
+    }
+    #successModal button, #memberModal button {
+        display: none !important;
+    }
+}

@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VS Fitness Club & Personal Coaching | Nagpur's Premier Gym & Transformation Hub</title>
+    <meta name="description" content="Transform your physique at VS Fitness Club, Nagpur (Dharampeth & Giripeth). World-class biomechanical equipment, certified elite personal coaches, customized nutrition, and guaranteed fat loss & muscle building results.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS (Local & Fast) -->
+    <script src="tailwind.js"></script>
+    <script>
+        if (typeof tailwind !== 'undefined') {
+            tailwind.config = {
+                darkMode: 'class',
+                theme: {
+                    extend: {
+                        colors: {
+                            brand: {
+                                volt: '#D4FF00',
+                                voltHover: '#BCDF00',
+                                dark: '#08090C',
+                                surface: '#111319',
+                                card: '#161922',
+                                border: '#232734',
+                                accent: '#00F0FF',
+                                flame: '#FF462D'
+                            }
+                        },
+                        fontFamily: {
+                            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                            display: ['"Syne"', 'sans-serif'],
+                            bebas: ['"Bebas Neue"', 'sans-serif']
+                        }
+                    }
+                }
+            };
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Lucide Icons (Local) -->
+    <script src="lucide.js"></script>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans antialiased selection:bg-brand-volt selection:text-black min-h-screen relative overflow-x-hidden">
+
+    <!-- Top Urgency Notification Bar -->
+    <div id="topUrgencyBar" class="bg-gradient-to-r from-brand-flame via-red-600 to-amber-500 text-white text-xs sm:text-sm font-semibold py-2 px-4 text-center tracking-wide flex items-center justify-center gap-2 relative z-50">
+        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-black/30 backdrop-blur text-white text-[11px] uppercase tracking-wider font-bold">
+            <span class="w-2 h-2 rounded-full bg-brand-volt animate-ping"></span> Live Alert
+        </span>
+        <span id="urgencyBarText">🔥 Limited Coaching Slots: Only <strong>5 Personal Coaching Passes</strong> remaining in Dharampeth / Giripeth batch!</span>
+        <button onclick="openVipModal()" class="ml-2 underline font-bold hover:text-brand-volt transition hidden sm:inline">Claim Free Trial Pass &rarr;</button>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="sticky top-0 z-40 bg-brand-dark/95 backdrop-blur-xl border-b border-brand-border/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+            <!-- Brand Logo with Clear Spacing Divider -->
+            <a href="#" class="flex items-center gap-3.5 group flex-shrink-0 mr-2 xl:mr-6 pr-4 xl:pr-6 border-r border-brand-border/60">
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-volt to-lime-500 flex items-center justify-center font-bebas text-2xl text-black shadow-lg shadow-brand-volt/20 group-hover:scale-105 transition-transform">
+                    VS
+                </div>
+                <div>
+                    <div class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-white flex items-center gap-1.5">
+                        VS FITNESS <span class="text-brand-volt text-xs px-1.5 py-0.5 bg-brand-volt/10 border border-brand-volt/30 rounded font-sans uppercase font-bold tracking-wider">CLUB</span>
+                    </div>
+                    <p class="text-[10px] sm:text-[11px] text-slate-400 font-medium tracking-wider uppercase">Dharampeth • Giripeth, Nagpur</p>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Menu: Spacious Pills with Interactive Hover Highlight -->
+            <nav class="hidden xl:flex items-center gap-1.5 lg:gap-2 text-xs uppercase tracking-wider font-bold">
+                <a href="#coaching" class="nav-link-pill px-3.5 py-2 rounded-xl text-slate-300 hover:text-brand-volt hover:bg-white/5 transition flex items-center gap-1">
+                    <span>Programs</span>
+                </a>
+                <a href="#results" class="nav-link-pill px-3.5 py-2 rounded-xl text-slate-300 hover:text-brand-volt hover:bg-white/5 transition flex items-center gap-1">
+                    <span>Transformations</span>
+                </a>
+                <a href="#pricing" class="nav-link-pill px-3.5 py-2 rounded-xl text-slate-300 hover:text-brand-volt hover:bg-white/5 transition flex items-center gap-1">
+                    <span>Pricing</span>
+                </a>
+                <a href="#trainers" class="nav-link-pill px-3.5 py-2 rounded-xl text-slate-300 hover:text-brand-volt hover:bg-white/5 transition flex items-center gap-1">
+                    <span>Coaches</span>
+                </a>
+                <a href="#calculator" class="nav-link-pill px-3.5 py-2 rounded-xl text-slate-300 hover:text-brand-volt hover:bg-white/5 transition flex items-center gap-1">
+                    <span>Calculator</span>
+                </a>
+                <a href="#location" class="nav-link-pill px-3.5 py-2 rounded-xl text-slate-300 hover:text-brand-volt hover:bg-white/5 transition flex items-center gap-1">
+                    <span>Location</span>
+                </a>
+            </nav>
+
+            <!-- Action CTAs & Auth Header Container -->
+            <div class="hidden sm:flex items-center gap-2.5 flex-shrink-0">
+                <button onclick="openVipModal()" class="px-3 py-2 rounded-xl border border-brand-volt/40 text-brand-volt hover:bg-brand-volt/10 transition text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 hover:scale-105">
+                    <i data-lucide="ticket" class="w-3.5 h-3.5"></i> Free Pass
+                </button>
+                <button onclick="scrollToPricing()" class="px-4 py-2 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-xs uppercase tracking-wider shadow-lg shadow-brand-volt/25 transition transform hover:-translate-y-0.5 flex items-center gap-1.5">
+                    <i data-lucide="zap" class="w-3.5 h-3.5 fill-black"></i> Join Now
+                </button>
+                
+                <!-- Dynamic Auth Desktop Container -->
+                <div id="authNavDesktop" class="flex items-center gap-2 pl-2 border-l border-brand-border">
+                    <!-- Populated by renderAuthUI() -->
+                </div>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button id="mobileMenuBtn" class="xl:hidden p-2 rounded-lg bg-brand-surface border border-brand-border text-slate-300 hover:text-white" aria-label="Toggle Menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobileMenu" class="xl:hidden hidden bg-brand-surface border-b border-brand-border px-6 py-6 space-y-4">
+            <a href="#coaching" class="mobile-link block text-base font-semibold text-slate-200 hover:text-brand-volt">Coaching Programs</a>
+            <a href="#results" class="mobile-link block text-base font-semibold text-slate-200 hover:text-brand-volt">Transformations</a>
+            <a href="#pricing" class="mobile-link block text-base font-semibold text-slate-200 hover:text-brand-volt">Pricing & Plans</a>
+            <a href="#trainers" class="mobile-link block text-base font-semibold text-slate-200 hover:text-brand-volt">Elite Coaches</a>
+            <a href="#calculator" class="mobile-link block text-base font-semibold text-slate-200 hover:text-brand-volt">Fitness Calculator</a>
+            <a href="#facility" class="mobile-link block text-base font-semibold text-slate-200 hover:text-brand-volt">Gym Tour</a>
+            <a href="#location" class="mobile-link block text-base font-semibold text-slate-200 hover:text-brand-volt">Nagpur Location</a>
+            <div class="pt-4 flex flex-col gap-3">
+                <button onclick="openVipModal()" class="w-full py-3 rounded-xl border border-brand-volt text-brand-volt font-bold text-center">Claim Free VIP Day Pass</button>
+                <button onclick="scrollToPricing()" class="w-full py-3 rounded-xl bg-brand-volt text-black font-extrabold text-center">Join & Pay Online</button>
+            </div>
+            <!-- Dynamic Auth Mobile Container -->
+            <div id="authNavMobile" class="pt-3 border-t border-brand-border flex flex-col gap-2">
+                <!-- Populated by renderAuthUI() -->
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION: High-energy, High Conversion -->
+    <section class="relative pt-12 pb-20 lg:pt-20 lg:pb-32 overflow-hidden">
+        <!-- Ambient Glowing Orbs -->
+        <div class="absolute top-1/4 -left-48 w-96 h-96 bg-brand-volt/15 rounded-full blur-[140px] pointer-events-none"></div>
+        <div class="absolute bottom-10 -right-48 w-96 h-96 bg-brand-accent/15 rounded-full blur-[150px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                <!-- Left Hero Copy -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Rating Badge -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-brand-surface/90 border border-brand-border backdrop-blur-md shadow-inner">
+                        <div class="flex text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <span class="text-xs font-bold text-white tracking-wide">4.9 / 5.0 Rating</span>
+                        <span class="text-xs text-slate-400">• 450+ Nagpur Member Reviews</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight leading-[1.05] text-white">
+                        STOP GUESSING. <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-volt via-emerald-300 to-brand-accent">
+                            START TRANSFORMING.
+                        </span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                        Nagpur's elite coaching gym in Dharampeth / Giripeth. Science-based progressive overload, custom nutrition blueprints, and 1-on-1 personal mentorship engineered to get you lean, muscular, and unbreakable.
+                    </p>
+
+                    <!-- Trust Stats Bar -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-6 py-3 max-w-lg mx-auto lg:mx-0">
+                        <div class="bg-brand-surface/60 border border-brand-border/80 rounded-2xl p-3 sm:p-4 text-center">
+                            <div class="font-bebas text-2xl sm:text-3xl text-brand-volt tracking-wide">1,200+</div>
+                            <div class="text-[11px] sm:text-xs text-slate-400 uppercase font-semibold">Transformations</div>
+                        </div>
+                        <div class="bg-brand-surface/60 border border-brand-border/80 rounded-2xl p-3 sm:p-4 text-center">
+                            <div class="font-bebas text-2xl sm:text-3xl text-brand-accent tracking-wide">10,000 SQFT</div>
+                            <div class="text-[11px] sm:text-xs text-slate-400 uppercase font-semibold">2 Multi-Level Floors</div>
+                        </div>
+                        <div class="bg-brand-surface/60 border border-brand-border/80 rounded-2xl p-3 sm:p-4 text-center">
+                            <div class="font-bebas text-2xl sm:text-3xl text-white tracking-wide">100%</div>
+                            <div class="text-[11px] sm:text-xs text-slate-400 uppercase font-semibold">Result Guarantee</div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons & Guarantee -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                        <button onclick="scrollToPricing()" class="px-8 py-4 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-sm uppercase tracking-wider shadow-xl shadow-brand-volt/25 transition transform hover:-translate-y-1 flex items-center justify-center gap-3 group">
+                            <span>Claim Your Coaching Spot</span>
+                            <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                        <button onclick="openVipModal()" class="px-6 py-4 rounded-xl bg-brand-surface hover:bg-brand-card border border-brand-border hover:border-brand-volt/50 text-white font-bold text-sm tracking-wide transition flex items-center justify-center gap-2">
+                            <i data-lucide="sparkles" class="w-4 h-4 text-brand-volt"></i> Get 1-Day Free VIP Pass
+                        </button>
+                    </div>
+
+                    <!-- Micro Social Proof -->
+                    <div class="flex items-center justify-center lg:justify-start gap-3 pt-2 text-xs text-slate-400">
+                        <div class="flex -space-x-2">
+                            <img class="w-8 h-8 rounded-full border-2 border-brand-dark object-cover" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop" alt="Member">
+                            <img class="w-8 h-8 rounded-full border-2 border-brand-dark object-cover" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="Member">
+                            <img class="w-8 h-8 rounded-full border-2 border-brand-dark object-cover" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&h=100&fit=crop" alt="Member">
+                            <div class="w-8 h-8 rounded-full border-2 border-brand-dark bg-brand-card text-[10px] font-bold text-brand-volt flex items-center justify-center">+450</div>
+                        </div>
+                        <span>Joined this month by residents of Dharampeth, Ramdaspeth, and Civil Lines.</span>
+                    </div>
+                </div>
+
+                <!-- Right Hero Visual Card -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <!-- Neon Glow Underlay -->
+                        <div class="absolute -inset-1.5 bg-gradient-to-r from-brand-volt via-brand-accent to-emerald-500 rounded-3xl blur-xl opacity-30 animate-pulse"></div>
+
+                        <!-- Card Body -->
+                        <div class="relative rounded-3xl bg-brand-surface border border-brand-border overflow-hidden shadow-2xl">
+                            <!-- Hero Image -->
+                            <div class="relative h-80 sm:h-96 w-full overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900&auto=format&fit=crop&q=80" alt="VS Fitness Club Coaching Area" class="w-full h-full object-cover transform hover:scale-105 transition duration-700">
+                                <div class="absolute inset-0 bg-gradient-to-t from-brand-surface via-brand-surface/20 to-transparent"></div>
+                                
+                                <!-- Floating Badge Top Right -->
+                                <div class="absolute top-4 right-4 bg-black/75 backdrop-blur-md border border-white/10 px-3 py-1.5 rounded-full flex items-center gap-1.5 text-xs font-semibold text-brand-volt">
+                                    <span class="w-2 h-2 rounded-full bg-brand-volt"></span> Open Today: 6 AM – 10 PM
+                                </div>
+
+                                <!-- Floating Offer Card Bottom Left -->
+                                <div class="absolute bottom-4 left-4 right-4 bg-brand-card/90 backdrop-blur-md border border-brand-border/80 p-3.5 rounded-2xl flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-10 h-10 rounded-xl bg-brand-volt/15 border border-brand-volt/40 flex items-center justify-center text-brand-volt">
+                                            <i data-lucide="award" class="w-5 h-5"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-xs font-bold text-white">Guaranteed Transformation</div>
+                                            <div class="text-[11px] text-slate-400">14-Day Money Back Promise</div>
+                                        </div>
+                                    </div>
+                                    <span class="text-xs font-bold text-brand-volt px-2 py-1 bg-brand-volt/10 rounded-lg">Zero Risk</span>
+                                </div>
+                            </div>
+
+                            <!-- Quick Fast-Action Form inside Hero -->
+                            <div class="p-6 bg-brand-surface space-y-4">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <h3 class="text-sm font-bold text-white uppercase tracking-wider">Fast VIP Consultation</h3>
+                                        <p class="text-xs text-slate-400">Get customized coach recommendation</p>
+                                    </div>
+                                    <span class="text-xs font-bold text-brand-volt bg-brand-volt/10 px-2.5 py-1 rounded-full">Instant Callback</span>
+                                </div>
+
+                                <form id="quickConsultForm" onsubmit="handleQuickConsult(event)" class="space-y-3">
+                                    <div>
+                                        <input type="text" id="qcName" required placeholder="Your Full Name" class="w-full px-3.5 py-2.5 text-xs rounded-xl bg-brand-dark/80 border border-brand-border text-white placeholder-slate-500 focus:outline-none focus:border-brand-volt">
+                                    </div>
+                                    <div class="grid grid-cols-2 gap-2">
+                                        <input type="tel" id="qcPhone" required placeholder="Phone / WhatsApp" class="w-full px-3.5 py-2.5 text-xs rounded-xl bg-brand-dark/80 border border-brand-border text-white placeholder-slate-500 focus:outline-none focus:border-brand-volt">
+                                        <select id="qcGoal" class="w-full px-3.5 py-2.5 text-xs rounded-xl bg-brand-dark/80 border border-brand-border text-slate-300 focus:outline-none focus:border-brand-volt">
+                                            <option value="Fat Loss & Toning">Fat Loss & Toning</option>
+                                            <option value="Lean Muscle Gain">Muscle Hypertrophy</option>
+                                            <option value="Strength & Power">Strength Training</option>
+                                            <option value="General Health">Fitness & Mobility</option>
+                                        </select>
+                                    </div>
+                                    <button type="submit" class="w-full py-3 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-xs uppercase tracking-wider transition shadow-lg shadow-brand-volt/20">
+                                        Get Free Diet & Workout Plan
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST STRIP: Key Advantages -->
+    <section class="border-y border-brand-border/80 bg-brand-surface/40 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center md:text-left">
+                <div class="flex items-center gap-3.5 justify-center md:justify-start">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-volt flex-shrink-0">
+                        <i data-lucide="dumbbell" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Imported Biomechanics</h4>
+                        <p class="text-xs text-slate-400">Target muscle with zero joint stress</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3.5 justify-center md:justify-start">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-accent flex-shrink-0">
+                        <i data-lucide="utensils" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Tailored Indian Nutrition</h4>
+                        <p class="text-xs text-slate-400">Pure Veg & Non-Veg macros that fit your life</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3.5 justify-center md:justify-start">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-card border border-brand-border flex items-center justify-center text-emerald-400 flex-shrink-0">
+                        <i data-lucide="activity" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Weekly InBody Tracking</h4>
+                        <p class="text-xs text-slate-400">Detailed Visceral Fat & Skeletal Muscle</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3.5 justify-center md:justify-start">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-card border border-brand-border flex items-center justify-center text-amber-400 flex-shrink-0">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">K11 & CSCS Certified</h4>
+                        <p class="text-xs text-slate-400">Coached by certified sports specialists</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEFORE / AFTER INTERACTIVE TRANSFORMATION SHOWCASE -->
+    <section id="results" class="py-20 lg:py-28 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-volt bg-brand-volt/10 border border-brand-volt/30 px-3.5 py-1.5 rounded-full">
+                    Real Nagpur Proof
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-display font-extrabold text-white">
+                    REAL CLIENTS. REAL NUMBERS. <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-volt to-emerald-400">NO GIMMICKS.</span>
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Slide back and forth to inspect authentic transformations achieved under VS Fitness coaching right here in Dharampeth & Giripeth.
+                </p>
+            </div>
+
+            <!-- Transformation Slider Showcase Container -->
+            <div class="grid lg:grid-cols-12 gap-8 items-center">
+                <!-- Interactive Comparison Slider -->
+                <div class="lg:col-span-7">
+                    <div class="relative bg-brand-surface border border-brand-border rounded-3xl p-4 sm:p-6 shadow-2xl">
+                        <!-- Before/After Slider Element -->
+                        <div class="relative w-full h-[360px] sm:h-[460px] rounded-2xl overflow-hidden select-none touch-none" id="transformationSlider">
+                            <!-- After Image (Background) -->
+                            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=900&auto=format&fit=crop&q=80" alt="After Transformation" class="absolute inset-0 w-full h-full object-cover object-top pointer-events-none">
+                            <div class="absolute top-4 right-4 bg-brand-volt text-black font-extrabold text-xs px-3 py-1 rounded-full uppercase tracking-wider z-10 shadow-lg">
+                                AFTER: 16 WEEKS (72 KG • 11% BODY FAT)
+                            </div>
+
+                            <!-- Before Image (Clipped Foreground) -->
+                            <div id="beforeImageWrapper" class="absolute inset-0 w-1/2 overflow-hidden pointer-events-none border-r-2 border-brand-volt">
+                                <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=900&auto=format&fit=crop&q=80" alt="Before Transformation" class="absolute top-0 left-0 h-full w-[800px] max-w-none object-cover object-top filter grayscale contrast-125">
+                                <div class="absolute top-4 left-4 bg-black/80 text-white font-bold text-xs px-3 py-1 rounded-full uppercase tracking-wider z-10 border border-white/20">
+                                    BEFORE: DAY 1 (94 KG)
+                                </div>
+                            </div>
+
+                            <!-- Drag Handle -->
+                            <div id="sliderHandle" class="absolute top-0 bottom-0 left-1/2 -ml-5 w-10 flex items-center justify-center cursor-ew-resize z-20">
+                                <div class="w-10 h-10 rounded-full bg-brand-volt text-black flex items-center justify-center shadow-xl shadow-black/80 border-2 border-black font-bold">
+                                    <i data-lucide="chevrons-left-right" class="w-5 h-5"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-4 text-xs text-slate-400">
+                            <span class="flex items-center gap-1.5"><i data-lucide="hand" class="w-4 h-4 text-brand-volt"></i> Drag slider to compare</span>
+                            <span>Client: <strong>Aman S. (Giripeth, Nagpur)</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transformation Stats Breakdown -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-brand-surface border border-brand-border rounded-3xl p-6 sm:p-8 space-y-6">
+                        <div class="flex items-center justify-between border-b border-brand-border pb-4">
+                            <div>
+                                <h3 class="text-xl font-extrabold text-white">Aman's 16-Week Case Study</h3>
+                                <p class="text-xs text-brand-volt font-medium">Software Engineer • VS Pro Coaching Tier</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-bold text-xs">
+                                Verified Result
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-brand-card p-4 rounded-2xl border border-brand-border">
+                                <span class="text-xs text-slate-400 uppercase font-semibold">Weight Dropped</span>
+                                <div class="text-2xl font-bebas text-brand-volt mt-1">-22 KILOGRAMS</div>
+                                <span class="text-[11px] text-slate-400">94 kg down to 72 kg</span>
+                            </div>
+                            <div class="bg-brand-card p-4 rounded-2xl border border-brand-border">
+                                <span class="text-xs text-slate-400 uppercase font-semibold">Body Fat Dropped</span>
+                                <div class="text-2xl font-bebas text-brand-accent mt-1">29% &rarr; 11%</div>
+                                <span class="text-[11px] text-slate-400">Visceral fat safely normalized</span>
+                            </div>
+                            <div class="bg-brand-card p-4 rounded-2xl border border-brand-border">
+                                <span class="text-xs text-slate-400 uppercase font-semibold">Waist Reduction</span>
+                                <div class="text-2xl font-bebas text-emerald-400 mt-1">-7.5 INCHES</div>
+                                <span class="text-[11px] text-slate-400">38 in to 30.5 in waist</span>
+                            </div>
+                            <div class="bg-brand-card p-4 rounded-2xl border border-brand-border">
+                                <span class="text-xs text-slate-400 uppercase font-semibold">Deadlift Strength</span>
+                                <div class="text-2xl font-bebas text-white mt-1">+60 KG PR</div>
+                                <span class="text-[11px] text-slate-400">Injury-free progressive overload</span>
+                            </div>
+                        </div>
+
+                        <blockquote class="italic text-slate-300 text-xs sm:text-sm bg-brand-dark/60 p-4 rounded-xl border-l-4 border-brand-volt leading-relaxed">
+                            "I had tried 3 different gyms in Nagpur and failed because nobody held me accountable. At VS Fitness, Coach Sameer gave me an exact meal schedule that allowed home cooked roti and paneer, plus corrected my posture. In 4 months, my life totally transformed."
+                        </blockquote>
+
+                        <button onclick="scrollToPricing()" class="w-full py-4 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-xs uppercase tracking-wider transition shadow-lg shadow-brand-volt/20 flex items-center justify-center gap-2">
+                            <span>I Want A Similar Transformation</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mini Gallery of other transformations -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+                <div class="bg-brand-surface rounded-2xl border border-brand-border p-3 group hover:border-brand-volt/50 transition">
+                    <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=500&auto=format&fit=crop&q=80" alt="Priya Transformation" class="w-full h-40 object-cover rounded-xl mb-3">
+                    <div class="text-xs font-bold text-white">Priya Deshmukh</div>
+                    <div class="text-[11px] text-brand-volt">-14kg Post-Pregnancy Fat Loss</div>
+                    <div class="text-[10px] text-slate-400">Dharampeth • 12 Weeks</div>
+                </div>
+                <div class="bg-brand-surface rounded-2xl border border-brand-border p-3 group hover:border-brand-volt/50 transition">
+                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=500&auto=format&fit=crop&q=80" alt="Rahul Transformation" class="w-full h-40 object-cover rounded-xl mb-3">
+                    <div class="text-xs font-bold text-white">Rahul Kulkarni</div>
+                    <div class="text-[11px] text-brand-accent">+6kg Lean Muscle Hypertrophy</div>
+                    <div class="text-[10px] text-slate-400">Giripeth • 16 Weeks</div>
+                </div>
+                <div class="bg-brand-surface rounded-2xl border border-brand-border p-3 group hover:border-brand-volt/50 transition">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=500&auto=format&fit=crop&q=80" alt="Sneha Transformation" class="w-full h-40 object-cover rounded-xl mb-3">
+                    <div class="text-xs font-bold text-white">Sneha Patel</div>
+                    <div class="text-[11px] text-emerald-400">Reversed PCOS & Gained Strength</div>
+                    <div class="text-[10px] text-slate-400">Civil Lines • 20 Weeks</div>
+                </div>
+                <div class="bg-brand-surface rounded-2xl border border-brand-border p-3 group hover:border-brand-volt/50 transition">
+                    <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=500&auto=format&fit=crop&q=80" alt="Amit Transformation" class="w-full h-40 object-cover rounded-xl mb-3">
+                    <div class="text-xs font-bold text-white">Dr. Amit Bhave</div>
+                    <div class="text-[11px] text-brand-volt">-18kg & Resolved Lower Back Pain</div>
+                    <div class="text-[10px] text-slate-400">Ramdaspeth • 24 Weeks</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COACHING PROGRAMS ARCHITECTURE -->
+    <section id="coaching" class="py-24 bg-brand-surface/30 border-y border-brand-border relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-accent bg-brand-accent/10 border border-brand-accent/30 px-3.5 py-1.5 rounded-full">
+                    Targeted Pathways
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-display font-extrabold text-white">
+                    BUILT FOR SPECIFIC GOALS. <br>
+                    <span class="text-brand-volt">NOT GENERIC WORKOUTS.</span>
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Every body is distinct. Choose a tailored coaching protocol built by master trainers to deliver maximum return on your physical effort. Hover and click any program to inspect full curriculum.
+                </p>
+            </div>
+
+            <!-- Program Cards Grid with Generous Spacing & Big-Website Interactive Hover Animation -->
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-10">
+                <!-- Program 1: Hypertrophy & Muscle -->
+                <div onclick="openProgramDetail('hypertrophy')" class="program-card border border-brand-border rounded-3xl p-8 lg:p-9 hover:border-brand-volt/80 transition-all duration-500 relative group flex flex-col justify-between cursor-pointer">
+                    <!-- Top Hover Action Hint Pill -->
+                    <div class="absolute top-5 right-5 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-2 group-hover:translate-x-0 flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-volt text-black text-[10px] font-extrabold uppercase tracking-wider shadow-lg shadow-brand-volt/20">
+                        <span>Inspect Program</span>
+                        <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="w-14 h-14 rounded-2xl bg-brand-volt/10 border border-brand-volt/30 flex items-center justify-center text-brand-volt group-hover:scale-110 group-hover:bg-brand-volt group-hover:text-black transition-all duration-300">
+                            <i data-lucide="flame" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-extrabold text-white group-hover:text-brand-volt transition-colors">Hypertrophy & Muscle</h3>
+                            <p class="text-xs text-brand-volt font-semibold mt-1">Sculpt Dense, Aesthetic Muscle</p>
+                        </div>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Optimal mechanical tension, strict form execution, hypertrophy rep ranges, and targeted macronutrient surplus designed to build lean muscle mass while keeping visceral fat suppressed.
+                        </p>
+                        <ul class="space-y-3 text-xs text-slate-300">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-volt"></i> RPE-based load progression logs</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-volt"></i> Muscle group specialization splits</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-volt"></i> High-protein vegetarian & non-veg meal plans</li>
+                        </ul>
+                    </div>
+                    <div class="pt-8">
+                        <button onclick="event.stopPropagation(); selectPlanKey('tier2')" class="w-full py-3.5 rounded-xl bg-brand-card hover:bg-brand-volt hover:text-black border border-brand-border hover:border-transparent text-white font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2 group-hover:bg-brand-volt group-hover:text-black">
+                            <span>Enroll In Hypertrophy &rarr;</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Program 2: Rapid Fat Shred (Featured) -->
+                <div onclick="openProgramDetail('shred')" class="program-card border-2 border-brand-volt rounded-3xl p-8 lg:p-9 shadow-2xl shadow-brand-volt/15 relative group flex flex-col justify-between cursor-pointer transform lg:-translate-y-2">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand-volt text-black text-[11px] font-extrabold px-4 py-1 rounded-full uppercase tracking-wider shadow-md">
+                        🔥 Most Demanded Nagpur Program
+                    </div>
+
+                    <!-- Top Hover Action Hint Pill -->
+                    <div class="absolute top-5 right-5 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-2 group-hover:translate-x-0 flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-volt text-black text-[10px] font-extrabold uppercase tracking-wider shadow-lg shadow-brand-volt/20">
+                        <span>Inspect Program</span>
+                        <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                    </div>
+
+                    <div class="space-y-6 pt-2">
+                        <div class="w-14 h-14 rounded-2xl bg-brand-volt/20 border border-brand-volt/40 flex items-center justify-center text-brand-volt group-hover:scale-110 group-hover:bg-brand-volt group-hover:text-black transition-all duration-300">
+                            <i data-lucide="zap" class="w-7 h-7 fill-brand-volt group-hover:fill-black"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-extrabold text-white group-hover:text-brand-volt transition-colors">Rapid Fat Shred</h3>
+                            <p class="text-xs text-brand-volt font-semibold mt-1">Accelerated Metabolic Conditioning</p>
+                        </div>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Metabolic resistance circuits, high-intensity intervals, and structured caloric deficit protocol to melt stubborn belly fat and handle cravings without starvation.
+                        </p>
+                        <ul class="space-y-3 text-xs text-slate-300">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-volt"></i> Calorie & macro tracking mobile accountability</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-volt"></i> Fasted/Post-workout cardio programming</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-volt"></i> Bi-weekly body composition scans on InBody</li>
+                        </ul>
+                    </div>
+                    <div class="pt-8">
+                        <button onclick="event.stopPropagation(); selectPlanKey('tier2')" class="w-full py-4 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-xs uppercase tracking-wider transition shadow-lg shadow-brand-volt/25 flex items-center justify-center gap-2">
+                            <span>Enroll In Fat Shred &rarr;</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Program 3: Strength & Longevity -->
+                <div onclick="openProgramDetail('strength')" class="program-card border border-brand-border rounded-3xl p-8 lg:p-9 hover:border-brand-accent/80 transition-all duration-500 relative group flex flex-col justify-between cursor-pointer">
+                    <!-- Top Hover Action Hint Pill -->
+                    <div class="absolute top-5 right-5 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-2 group-hover:translate-x-0 flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-accent text-black text-[10px] font-extrabold uppercase tracking-wider shadow-lg shadow-brand-accent/20">
+                        <span>Inspect Program</span>
+                        <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="w-14 h-14 rounded-2xl bg-brand-accent/10 border border-brand-accent/30 flex items-center justify-center text-brand-accent group-hover:scale-110 group-hover:bg-brand-accent group-hover:text-black transition-all duration-300">
+                            <i data-lucide="shield" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-extrabold text-white group-hover:text-brand-accent transition-colors">Strength & Longevity</h3>
+                            <p class="text-xs text-brand-accent font-semibold mt-1">Joint Armor, Posture & Power</p>
+                        </div>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Designed for executives, doctors, and professionals who spend hours seated. Correct anterior pelvic tilt, build core stiffness, eliminate neck pain, and lift heavier pain-free.
+                        </p>
+                        <ul class="space-y-3 text-xs text-slate-300">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-accent"></i> Postural rehabilitation & mobility drills</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-accent"></i> Compound lift technique coaching (Squat, Bench, Deadlift)</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-accent"></i> Stress & cortisol management protocols</li>
+                        </ul>
+                    </div>
+                    <div class="pt-8">
+                        <button onclick="event.stopPropagation(); selectPlanKey('tier3')" class="w-full py-3.5 rounded-xl bg-brand-card hover:bg-brand-accent hover:text-black border border-brand-border hover:border-transparent text-white font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2 group-hover:bg-brand-accent group-hover:text-black">
+                            <span>Enroll In Strength &rarr;</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE FITNESS & MACRO CALCULATOR -->
+    <section id="calculator" class="py-20 relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-brand-surface via-brand-card to-brand-surface border border-brand-border rounded-3xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+                <div class="absolute -top-32 -right-32 w-80 h-80 bg-brand-volt/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+                <div class="text-center max-w-2xl mx-auto space-y-3 mb-10">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-volt bg-brand-volt/10 border border-brand-volt/30 px-3 py-1 rounded-full">
+                        Instant Science Check
+                    </span>
+                    <h2 class="text-2xl sm:text-4xl font-display font-extrabold text-white">
+                        CALCULATE YOUR TRANSFORMATION METRICS
+                    </h2>
+                    <p class="text-slate-400 text-xs sm:text-sm">
+                        Find out your daily maintenance calories, target protein, and exact coaching plan needed to hit your ideal physique in 90 days.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8 items-start">
+                    <!-- Calculator Inputs -->
+                    <div class="space-y-4 bg-brand-dark/50 p-6 rounded-2xl border border-brand-border">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1">Gender</label>
+                                <select id="calcGender" class="w-full bg-brand-card border border-brand-border rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-brand-volt">
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1">Age (Years)</label>
+                                <input type="number" id="calcAge" value="28" min="15" max="80" class="w-full bg-brand-card border border-brand-border rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-brand-volt">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1">Weight (kg)</label>
+                                <input type="number" id="calcWeight" value="75" min="35" max="200" class="w-full bg-brand-card border border-brand-border rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-brand-volt">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1">Height (cm)</label>
+                                <input type="number" id="calcHeight" value="175" min="120" max="220" class="w-full bg-brand-card border border-brand-border rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-brand-volt">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Primary Objective</label>
+                            <select id="calcGoal" class="w-full bg-brand-card border border-brand-border rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-brand-volt">
+                                <option value="fat_loss">Aggressive Fat Loss (Cut)</option>
+                                <option value="muscle_gain">Lean Muscle Hypertrophy (Bulk)</option>
+                                <option value="recomp">Body Recomposition (Lose Fat + Build Muscle)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Activity Level</label>
+                            <select id="calcActivity" class="w-full bg-brand-card border border-brand-border rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-brand-volt">
+                                <option value="1.2">Sedentary (Desk Job, minimal exercise)</option>
+                                <option value="1.375" selected>Lightly Active (1-3 days gym workouts)</option>
+                                <option value="1.55">Moderately Active (3-5 days heavy lifting)</option>
+                                <option value="1.725">Very Active (6-7 days intense coaching)</option>
+                            </select>
+                        </div>
+
+                        <button onclick="calculateMetrics()" class="w-full py-3 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-xs uppercase tracking-wider transition shadow-lg shadow-brand-volt/20">
+                            Calculate My Target Plan
+                        </button>
+                    </div>
+
+                    <!-- Calculator Results Output Box -->
+                    <div class="bg-brand-card p-6 rounded-2xl border border-brand-border space-y-6">
+                        <div class="flex items-center justify-between border-b border-brand-border pb-4">
+                            <h3 class="text-sm font-bold uppercase tracking-wider text-white">Your Custom Prescription</h3>
+                            <span id="resBmiBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 font-bold border border-emerald-500/20">Normal BMI</span>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-brand-dark/70 p-3.5 rounded-xl border border-brand-border">
+                                <span class="text-[11px] text-slate-400">Target Daily Calories</span>
+                                <div id="resCalories" class="text-2xl font-bebas text-brand-volt mt-0.5">2,140 KCAL</div>
+                                <span class="text-[10px] text-slate-400">Tailored caloric window</span>
+                            </div>
+                            <div class="bg-brand-dark/70 p-3.5 rounded-xl border border-brand-border">
+                                <span class="text-[11px] text-slate-400">Daily Protein Requirement</span>
+                                <div id="resProtein" class="text-2xl font-bebas text-brand-accent mt-0.5">150 GRAMS</div>
+                                <span class="text-[10px] text-slate-400">2.0g per kg lean mass</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2">
+                            <span class="text-xs font-semibold text-slate-300">Recommended VS Coaching Protocol:</span>
+                            <div id="resRecommendation" class="p-3.5 rounded-xl bg-brand-volt/10 border border-brand-volt/30 text-xs text-slate-200 leading-relaxed font-medium">
+                                <strong>VS Pro Transformation Coaching</strong>: You need a 4-day progressive resistance split combined with high-protein meal tracking to shed 5-8kg of fat while preserving muscle density.
+                            </div>
+                        </div>
+
+                        <button onclick="scrollToPricing()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-brand-volt to-emerald-400 text-black font-extrabold text-xs uppercase tracking-wider transition shadow-lg shadow-brand-volt/20 flex items-center justify-center gap-2">
+                            <span>Claim This Plan At Discount</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING & PAYMENT CHECKOUT SECTION (WHY CUSTOMERS ACTUALLY PAY) -->
+    <section id="pricing" class="py-20 lg:py-28 relative bg-brand-surface/40 border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-volt bg-brand-volt/10 border border-brand-volt/30 px-3.5 py-1.5 rounded-full">
+                    Transparent Nagpur Membership & Coaching
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-display font-extrabold text-white">
+                    INVEST IN YOUR BODY. <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-volt via-emerald-400 to-brand-accent">
+                        PAY SECURELY ONLINE.
+                    </span>
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Instant UPI QR, Credit/Debit cards & EMI accepted. Instant confirmation receipt & digital member ID card upon joining.
+                </p>
+
+                <!-- Billing Cycle Switcher (Monthly vs 3-Months with 25% OFF) -->
+                <div class="inline-flex items-center p-1.5 rounded-2xl bg-brand-surface border border-brand-border mt-4">
+                    <button id="btnMonthly" onclick="setBillingCycle('monthly')" class="px-5 py-2 rounded-xl text-xs font-extrabold transition bg-brand-volt text-black shadow-md">
+                        Monthly Plan
+                    </button>
+                    <button id="btnQuarterly" onclick="setBillingCycle('quarterly')" class="px-5 py-2 rounded-xl text-xs font-extrabold transition text-slate-300 hover:text-white flex items-center gap-1.5">
+                        <span>Quarterly (3 Months)</span>
+                        <span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 text-[10px] uppercase font-bold">Save 25%</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Pricing Cards Grid -->
+            <div class="grid lg:grid-cols-3 gap-8 items-stretch">
+                <!-- TIER 1: Standard Club Access -->
+                <div class="bg-brand-surface border border-brand-border rounded-3xl p-8 flex flex-col justify-between hover:border-slate-600 transition">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Floor Access</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 text-[11px] font-semibold">Self-Guided</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-extrabold text-white" id="titleTier1">Starter Gym Access</h3>
+                            <p class="text-xs text-slate-400 mt-1">Full access to 4th & 5th floor equipment</p>
+                        </div>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-4xl font-bebas text-white" id="priceTier1">₹1,499</span>
+                            <span class="text-xs text-slate-400 font-medium" id="periodTier1">/ month</span>
+                        </div>
+                        <p class="text-xs text-slate-400 border-t border-brand-border pt-4" id="descTier1">
+                            Ideal for experienced lifters in Dharampeth who just need superior imported machines, heavy dumbbells, and cardio decks.
+                        </p>
+                        <ul class="space-y-3 text-xs text-slate-300">
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-volt"></i> Complete 10,000 sq.ft facility access</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-volt"></i> Heavy free-weight & dumbbell zone (up to 50kg)</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-volt"></i> Clean locker & shower amenities</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-volt"></i> Steam bath session weekly</li>
+                            <li class="flex items-center gap-2.5 text-slate-500"><i data-lucide="x" class="w-4 h-4"></i> 1-on-1 personal coach not included</li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-8">
+                        <button onclick="selectPlanKey('tier1')" class="w-full py-3.5 rounded-xl bg-brand-card hover:bg-slate-700 text-white font-extrabold text-xs uppercase tracking-wider transition border border-brand-border flex items-center justify-center gap-2">
+                            <span>Select & Pay Online</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TIER 2: Pro Transformation & Coaching (MOST POPULAR / BEST VALUE) -->
+                <div class="bg-brand-card border-2 border-brand-volt rounded-3xl p-8 flex flex-col justify-between relative shadow-2xl shadow-brand-volt/15 transform lg:-translate-y-2">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand-volt text-black text-[11px] font-extrabold px-5 py-1.5 rounded-full uppercase tracking-wider shadow-lg flex items-center gap-1.5">
+                        <i data-lucide="zap" class="w-3.5 h-3.5 fill-black"></i> MOST POPULAR • MAXIMUM RESULTS
+                    </div>
+
+                    <div class="space-y-6 pt-2">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-volt">Full 1-on-1 Coaching</span>
+                            <span class="px-2.5 py-1 rounded-full bg-brand-volt/15 text-brand-volt text-[11px] font-bold border border-brand-volt/30">Guaranteed Result</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-extrabold text-white" id="titleTier2">Pro Transformation Coaching</h3>
+                            <p class="text-xs text-brand-volt font-semibold mt-1">Dedicated Personal Coach & Nutrition Blueprint</p>
+                        </div>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-5xl font-bebas text-brand-volt" id="priceTier2">₹3,499</span>
+                            <span class="text-xs text-slate-300 font-medium" id="periodTier2">/ month</span>
+                        </div>
+                        <p class="text-xs text-slate-300 border-t border-brand-border pt-4" id="descTier2">
+                            The complete transformation formula. A certified coach supervises your technique, fixes your diet, and tracks your body composition weekly.
+                        </p>
+                        <ul class="space-y-3 text-xs text-slate-200">
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-volt"></i> <strong>Everything in Starter Gym Access</strong></li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-volt"></i> <strong>Dedicated Personal Trainer</strong> on floor</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-volt"></i> Custom Indian macro diet plan (Veg / Non-Veg)</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-volt"></i> Weekly InBody body fat scan & calibration</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-volt"></i> WhatsApp daily coach check-ins & accountability</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-volt"></i> 100% 14-Day Money Back Transformation Guarantee</li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-8 space-y-2">
+                        <button onclick="selectPlanKey('tier2')" class="w-full py-4 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-xs uppercase tracking-wider transition shadow-xl shadow-brand-volt/30 flex items-center justify-center gap-2">
+                            <span>Claim Coaching Spot & Pay Online</span>
+                            <i data-lucide="lock" class="w-4 h-4"></i>
+                        </button>
+                        <p class="text-[11px] text-center text-slate-400 flex items-center justify-center gap-1">
+                            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i> Instant UPI / Cards • 100% Refundable
+                        </p>
+                    </div>
+                </div>
+
+                <!-- TIER 3: VIP Elite Athlete & Executive -->
+                <div class="bg-brand-surface border border-brand-border rounded-3xl p-8 flex flex-col justify-between hover:border-slate-600 transition">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-accent">Executive Protocol</span>
+                            <span class="px-2.5 py-1 rounded-full bg-brand-accent/10 text-brand-accent text-[11px] font-semibold border border-brand-accent/20">VIP Master Trainer</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-extrabold text-white" id="titleTier3">Elite 1-on-1 VIP Coach</h3>
+                            <p class="text-xs text-slate-400 mt-1">Head Coach exclusive attention & priority</p>
+                        </div>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-4xl font-bebas text-brand-accent" id="priceTier3">₹6,999</span>
+                            <span class="text-xs text-slate-400 font-medium" id="periodTier3">/ month</span>
+                        </div>
+                        <p class="text-xs text-slate-400 border-t border-brand-border pt-4" id="descTier3">
+                            Strictly limited to 10 clients at any time. Direct coaching by Head Coach with biofeedback, bloodwork analysis, and reserved time slots.
+                        </p>
+                        <ul class="space-y-3 text-xs text-slate-300">
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> <strong>Everything in Pro Transformation</strong></li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> Senior Head Coach dedicated supervision</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> Bloodwork & hormonal review consultation</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> Reserved private locker & laundry service</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> Post-workout recovery whey shakes included daily</li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-8">
+                        <button onclick="selectPlanKey('tier3')" class="w-full py-3.5 rounded-xl bg-brand-card hover:bg-brand-accent hover:text-black text-white font-extrabold text-xs uppercase tracking-wider transition border border-brand-border flex items-center justify-center gap-2">
+                            <span>Select Elite & Pay Online</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Money-back guarantee card -->
+            <div class="mt-12 bg-brand-surface/70 border border-brand-border/80 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-4 text-center sm:text-left">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 flex-shrink-0">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">14-Day "No Questions Asked" Money-Back Guarantee</h4>
+                        <p class="text-xs text-slate-400">If you follow our coaching plan and aren't impressed by your initial energy and progress in 14 days, we refund 100% of your fee.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="text-xs font-semibold text-slate-300">Accepted:</span>
+                    <div class="flex items-center gap-2">
+                        <span class="px-2.5 py-1 rounded bg-black/40 border border-brand-border text-xs font-bold text-white">UPI / GPay</span>
+                        <span class="px-2.5 py-1 rounded bg-black/40 border border-brand-border text-xs font-bold text-white">PhonePe</span>
+                        <span class="px-2.5 py-1 rounded bg-black/40 border border-brand-border text-xs font-bold text-white">Cards</span>
+                        <span class="px-2.5 py-1 rounded bg-black/40 border border-brand-border text-xs font-bold text-white">Paytm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ELITE COACHES & TRAINERS PROFILES -->
+    <section id="trainers" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-volt bg-brand-volt/10 border border-brand-volt/30 px-3.5 py-1.5 rounded-full">
+                    Masters of Physiology
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-display font-extrabold text-white">
+                    MEET THE COACHES BEHIND <br>
+                    <span class="text-brand-volt">NAGPUR'S BEST PHYSIQUES</span>
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    No gym bro advice. Our trainers hold internationally recognized sports science certifications and have transformed hundreds of Nagpur residents.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Coach 1 -->
+                <div class="bg-brand-surface border border-brand-border rounded-3xl overflow-hidden group hover:border-brand-volt/50 transition duration-300">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=700&auto=format&fit=crop&q=80" alt="Head Coach Vikram" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-surface via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <span class="px-2.5 py-1 rounded-full bg-brand-volt text-black text-[10px] font-extrabold uppercase">Head Coach</span>
+                            <h3 class="text-xl font-extrabold text-white mt-1">Vikram Sharma, CSCS</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-center justify-between text-xs text-slate-400">
+                            <span>Experience: <strong>10+ Years</strong></span>
+                            <span>Transformed: <strong>500+ Clients</strong></span>
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Specializes in heavy strength biomechanics, competitive powerlifting, and severe body fat reduction. Certified Strength & Conditioning Specialist.
+                        </p>
+                        <button onclick="bookCoachConsultation('Vikram Sharma')" class="w-full py-2.5 rounded-xl bg-brand-card hover:bg-brand-volt hover:text-black border border-brand-border text-white text-xs font-bold uppercase transition">
+                            Book Free 1-on-1 Call &rarr;
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Coach 2 -->
+                <div class="bg-brand-surface border border-brand-border rounded-3xl overflow-hidden group hover:border-brand-volt/50 transition duration-300">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=700&auto=format&fit=crop&q=80" alt="Coach Sameer" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-surface via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <span class="px-2.5 py-1 rounded-full bg-brand-accent text-black text-[10px] font-extrabold uppercase">Master Coach</span>
+                            <h3 class="text-xl font-extrabold text-white mt-1">Sameer Joshi, K11</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-center justify-between text-xs text-slate-400">
+                            <span>Experience: <strong>7+ Years</strong></span>
+                            <span>Transformed: <strong>380+ Clients</strong></span>
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Expert in posture restoration, athletic endurance, functional fitness, and sustainable fat-loss nutrition protocols for busy working professionals.
+                        </p>
+                        <button onclick="bookCoachConsultation('Sameer Joshi')" class="w-full py-2.5 rounded-xl bg-brand-card hover:bg-brand-accent hover:text-black border border-brand-border text-white text-xs font-bold uppercase transition">
+                            Book Free 1-on-1 Call &rarr;
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Coach 3 -->
+                <div class="bg-brand-surface border border-brand-border rounded-3xl overflow-hidden group hover:border-brand-volt/50 transition duration-300">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=700&auto=format&fit=crop&q=80" alt="Coach Ananya" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-surface via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-400 text-black text-[10px] font-extrabold uppercase">Women's Specialist</span>
+                            <h3 class="text-xl font-extrabold text-white mt-1">Ananya Deshpande, ACE</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-center justify-between text-xs text-slate-400">
+                            <span>Experience: <strong>6+ Years</strong></span>
+                            <span>Transformed: <strong>310+ Women</strong></span>
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Focuses on female hormone optimization, PCOS reversal, core conditioning, glute hypertrophy, and post-partum rehabilitation.
+                        </p>
+                        <button onclick="bookCoachConsultation('Ananya Deshpande')" class="w-full py-2.5 rounded-xl bg-brand-card hover:bg-emerald-400 hover:text-black border border-brand-border text-white text-xs font-bold uppercase transition">
+                            Book Free 1-on-1 Call &rarr;
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVE BATCH SCHEDULE & SLOT BOOKING -->
+    <section class="py-16 bg-brand-surface/30 border-y border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-volt bg-brand-volt/10 border border-brand-volt/30 px-3 py-1 rounded-full">
+                        Daily Operational Hours
+                    </span>
+                    <h2 class="text-2xl sm:text-4xl font-display font-extrabold text-white mt-2">
+                        DAILY COACHING & BATCH SCHEDULE
+                    </h2>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-1">Open 7 Days a Week from 6:00 AM to 10:00 PM in Dharampeth / Giripeth</p>
+                </div>
+                <!-- Batch Filter Buttons -->
+                <div class="flex items-center gap-2">
+                    <button onclick="filterSchedule('morning')" id="schBtnMorning" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-volt text-black">Morning (6 AM - 11 AM)</button>
+                    <button onclick="filterSchedule('evening')" id="schBtnEvening" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-300 border border-brand-border">Evening (4 PM - 10 PM)</button>
+                </div>
+            </div>
+
+            <!-- Schedule Table / Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="scheduleContainer">
+                <!-- Dynamically populated or rendered -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FACILITY TOUR & AMENITIES (4TH & 5TH FLOOR) -->
+    <section id="facility" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-accent bg-brand-accent/10 border border-brand-accent/30 px-3.5 py-1.5 rounded-full">
+                    World-Class Infrastructure
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-display font-extrabold text-white">
+                    4TH & 5TH FLOOR LUXURY FACILITY
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Spanning two spacious floors at VS Building, Giripeth / Dharampeth. Engineered for athletes and fitness enthusiasts who refuse to compromise.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="relative rounded-2xl overflow-hidden border border-brand-border group">
+                    <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&auto=format&fit=crop&q=80" alt="Strength Floor" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="text-base font-bold text-white">Floor 4: Heavy Iron & Strength Arena</h4>
+                        <p class="text-xs text-slate-300">Olympic power racks, bumper plates, 50kg dumbbells, cable crossover stations.</p>
+                    </div>
+                </div>
+
+                <div class="relative rounded-2xl overflow-hidden border border-brand-border group">
+                    <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?w=600&auto=format&fit=crop&q=80" alt="Cardio & Aerobics" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="text-base font-bold text-white">Floor 5: Cardio, HIIT & Zumba Studio</h4>
+                        <p class="text-xs text-slate-300">Curved treadmills, StairMasters, assault bikes, air-conditioned dance & yoga hall.</p>
+                    </div>
+                </div>
+
+                <div class="relative rounded-2xl overflow-hidden border border-brand-border group">
+                    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=600&auto=format&fit=crop&q=80" alt="Recovery & Steam" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="text-base font-bold text-white">Steam Bath & Luxury Lockers</h4>
+                        <p class="text-xs text-slate-300">Hygienic steam chambers, private digital lockers, protein shake bar, valet parking.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION (HANDLING OBJECTIONS TO INCREASE SALES) -->
+    <section class="py-20 bg-brand-surface/30 border-t border-brand-border">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-volt bg-brand-volt/10 border border-brand-volt/30 px-3.5 py-1.5 rounded-full">
+                    Got Questions?
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-display font-extrabold text-white">
+                    FREQUENTLY ASKED QUESTIONS
+                </h2>
+                <p class="text-slate-400 text-xs sm:text-sm">Everything you need to know before joining Nagpur's premier coaching facility.</p>
+            </div>
+
+            <div class="space-y-4" id="faqAccordion">
+                <!-- Question 1 -->
+                <div class="bg-brand-surface border border-brand-border rounded-2xl p-5 cursor-pointer faq-item" onclick="toggleFaq(0)">
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-sm sm:text-base font-bold text-white">How is VS Fitness coaching different from regular gyms in Nagpur?</h4>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-volt faq-icon transition-transform"></i>
+                    </div>
+                    <div class="faq-content hidden pt-3 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-brand-border/60 mt-3">
+                        Most commercial gyms hand you a generic workout card and leave you alone. At VS Fitness Club, your coach is assigned directly to you. We design your progressive training volume, calculate your personalized Indian macro diet (vegetarian or non-vegetarian), correct your lift execution on every set, and track your fat loss weekly with InBody scans.
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="bg-brand-surface border border-brand-border rounded-2xl p-5 cursor-pointer faq-item" onclick="toggleFaq(1)">
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-sm sm:text-base font-bold text-white">Can I get a vegetarian diet chart that actually builds muscle?</h4>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-volt faq-icon transition-transform"></i>
+                    </div>
+                    <div class="faq-content hidden pt-3 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-brand-border/60 mt-3">
+                        Absolutely. Over 65% of our Nagpur members are vegetarians. We construct realistic nutrition plans based on paneer, curd, tofu, soya chunks, dal varieties, sprouts, whey protein, and local Maharashtrian whole foods without demanding unrealistic foreign ingredients.
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="bg-brand-surface border border-brand-border rounded-2xl p-5 cursor-pointer faq-item" onclick="toggleFaq(2)">
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-sm sm:text-base font-bold text-white">What payment methods do you accept online?</h4>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-volt faq-icon transition-transform"></i>
+                    </div>
+                    <div class="faq-content hidden pt-3 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-brand-border/60 mt-3">
+                        We accept instant UPI (Google Pay, PhonePe, Paytm, BHIM with dynamic QR verification), Visa, Mastercard, RuPay cards, Net Banking, and zero-interest EMI on quarterly and annual memberships. You immediately receive a digital receipt and admission barcode.
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="bg-brand-surface border border-brand-border rounded-2xl p-5 cursor-pointer faq-item" onclick="toggleFaq(3)">
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-sm sm:text-base font-bold text-white">Can I try out the gym before paying for a membership?</h4>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-volt faq-icon transition-transform"></i>
+                    </div>
+                    <div class="faq-content hidden pt-3 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-brand-border/60 mt-3">
+                        Yes! You can claim our <strong>Free 1-Day VIP Trial Pass</strong> using the button at the top of the page. You get full workout access, a body composition scan, and a quick consultation with our head coach at no cost.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION, MAP & CONTACT SECTION -->
+    <section id="location" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brand-surface border border-brand-border rounded-3xl overflow-hidden shadow-2xl">
+                <div class="grid lg:grid-cols-12">
+                    <!-- Contact Info Details -->
+                    <div class="lg:col-span-5 p-8 sm:p-12 space-y-8 flex flex-col justify-between">
+                        <div class="space-y-6">
+                            <span class="text-xs font-bold uppercase tracking-widest text-brand-volt bg-brand-volt/10 border border-brand-volt/30 px-3.5 py-1.5 rounded-full">
+                                Convenient Nagpur Location
+                            </span>
+                            <h3 class="text-3xl font-display font-extrabold text-white">
+                                VISIT VS FITNESS CLUB NAGPUR
+                            </h3>
+                            <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                                Located centrally in the heart of Nagpur at Giripeth / Dharampeth. Easily accessible from Ramdaspeth, Shankar Nagar, and Civil Lines.
+                            </p>
+
+                            <div class="space-y-4 pt-2">
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-volt flex-shrink-0">
+                                        <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-white">Address</div>
+                                        <div class="text-xs text-slate-300 mt-0.5">4th & 5th Floor, VS Building, Giripeth / Dharampeth, Nagpur, Maharashtra - 440010</div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-accent flex-shrink-0">
+                                        <i data-lucide="clock" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-white">Operational Hours</div>
+                                        <div class="text-xs text-slate-300 mt-0.5">Monday to Saturday: 6:00 AM – 10:00 PM <br>Sunday: 7:00 AM – 1:00 PM (Recovery Sessions)</div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center text-emerald-400 flex-shrink-0">
+                                        <i data-lucide="phone-call" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-white">Direct Desk & WhatsApp</div>
+                                        <div class="text-xs text-slate-300 mt-0.5">+91 95797 16331 / +91 712 2548900</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Direction Action Buttons -->
+                        <div class="pt-6 border-t border-brand-border space-y-3">
+                            <a href="https://www.google.com/maps/place/VS+Fitness+Club/@21.1414226,79.0625461,19z/data=!4m6!3m5!1s0x3bd4c1b59c4bccd9:0x92c0108d9c72b357!8m2!3d21.1436213!4d79.0645299!16s%2Fg%2F11yyhpc1yq?entry=ttu" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2 shadow-lg shadow-brand-volt/20">
+                                <i data-lucide="navigation" class="w-4 h-4 fill-black"></i> Open in Google Maps Navigation
+                            </a>
+                            <a href="https://wa.me/919579716331?text=Hi%20VS%20Fitness%20Club,%20I%20am%20interested%20in%20your%20Gym%20Coaching%20and%20Membership.%20Please%20guide%20me." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i> Chat Directly On WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Map View -->
+                    <div class="lg:col-span-7 bg-brand-card min-h-[400px] relative">
+                        <iframe 
+                            title="VS Fitness Club Nagpur Location"
+                            src="https://maps.google.com/maps?q=21.1436213,79.0645299&z=17&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; min-height: 440px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            class="filter contrast-125 saturate-150">
+                        </iframe>
+                        <div class="absolute bottom-4 left-4 bg-brand-dark/90 backdrop-blur-md border border-brand-border px-4 py-2 rounded-xl text-xs font-semibold text-white">
+                            📍 VS Fitness Club • Dharampeth / Giripeth, Nagpur
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-brand-border bg-brand-dark py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-brand-volt flex items-center justify-center font-bebas text-2xl text-black">
+                            VS
+                        </div>
+                        <span class="font-display font-extrabold text-lg text-white">VS FITNESS CLUB</span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Nagpur's premier biomechanical gym and results-driven personal coaching center. Empowering members with strength, discipline, and sustainable health.
+                    </p>
+                </div>
+                <div>
+                    <h5 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Quick Navigation</h5>
+                    <ul class="space-y-2 text-xs text-slate-400">
+                        <li><a href="#results" class="hover:text-brand-volt">Transformation Case Studies</a></li>
+                        <li><a href="#coaching" class="hover:text-brand-volt">Coaching Programs</a></li>
+                        <li><a href="#pricing" class="hover:text-brand-volt">Pricing & Online Payment</a></li>
+                        <li><a href="#trainers" class="hover:text-brand-volt">Certified Trainer Profiles</a></li>
+                        <li><a href="#calculator" class="hover:text-brand-volt">Free Macro Calculator</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Popular Programs</h5>
+                    <ul class="space-y-2 text-xs text-slate-400">
+                        <li><a href="#pricing" class="hover:text-brand-volt">Rapid Fat Loss Protocol</a></li>
+                        <li><a href="#pricing" class="hover:text-brand-volt">Hypertrophy & Muscle Gain</a></li>
+                        <li><a href="#pricing" class="hover:text-brand-volt">Women's Strength & Toning</a></li>
+                        <li><a href="#pricing" class="hover:text-brand-volt">Executive Posture & Back Care</a></li>
+                        <li><a href="#pricing" class="hover:text-brand-volt">Competition & Athlete Prep</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h5 class="text-xs font-bold uppercase tracking-wider text-white">Join Nagpur's Elite</h5>
+                    <p class="text-xs text-slate-400">Claim your free VIP day pass today or start personal coaching online.</p>
+                    <button onclick="openVipModal()" class="w-full py-3 rounded-xl bg-brand-volt text-black font-extrabold text-xs uppercase tracking-wider hover:bg-brand-voltHover transition">
+                        Claim Free Day Pass
+                    </button>
+                </div>
+            </div>
+
+            <div class="border-t border-brand-border/60 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>&copy; 2026 VS Fitness Club, Nagpur. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <span class="hover:text-slate-300">Privacy Policy</span>
+                    <span class="hover:text-slate-300">Membership Terms</span>
+                    <span class="hover:text-slate-300">Refund Guarantee</span>
+                    <button onclick="openAuthModal('admin')" class="text-slate-400 hover:text-amber-400 font-bold transition flex items-center gap-1">
+                        <i data-lucide="shield" class="w-3.5 h-3.5 text-amber-400"></i> Admin Portal
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODALS & INTERACTIVE OVERLAYS ==================== -->
+
+    <!-- 1. CHECKOUT & PAYMENT MODAL (THE ENGINE THAT MAKES CUSTOMERS PAY) -->
+    <div id="checkoutModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-xl bg-brand-surface border border-brand-border rounded-3xl p-6 sm:p-8 shadow-2xl my-8">
+            <!-- Close Button -->
+            <button onclick="closeCheckoutModal()" aria-label="Close Checkout" class="absolute top-4 right-4 px-3 py-1.5 rounded-full bg-brand-card hover:bg-red-500/20 text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 text-xs font-bold transition shadow-sm z-20 cursor-pointer">
+                <i data-lucide="x" class="w-4 h-4 text-red-400"></i> Close
+            </button>
+
+            <!-- Modal Header -->
+            <div class="border-b border-brand-border pb-4 mb-6 pr-24">
+                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-volt">
+                    <i data-lucide="shield-check" class="w-4 h-4"></i> 256-Bit SSL Encrypted Checkout
+                </div>
+                <h3 class="text-2xl font-display font-extrabold text-white mt-1">Complete Your Membership</h3>
+                <p class="text-xs text-slate-400">Instant activation & digital member pass issued upon payment.</p>
+            </div>
+
+            <!-- Order Summary Pill -->
+            <div class="bg-brand-card p-4 rounded-2xl border border-brand-border mb-6 flex items-center justify-between">
+                <div>
+                    <span class="text-xs text-slate-400">Selected Plan:</span>
+                    <div id="modalPlanName" class="text-base font-bold text-white">Pro Transformation Coaching</div>
+                    <span id="modalPlanCycle" class="text-[11px] text-brand-volt font-semibold">Monthly Membership</span>
+                </div>
+                <div class="text-right">
+                    <span class="text-xs text-slate-400">Total Due:</span>
+                    <div id="modalPlanPrice" class="text-2xl font-bebas text-brand-volt">₹3,499</div>
+                </div>
+            </div>
+
+            <!-- Coupon Code Field -->
+            <div class="mb-6">
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5">Have a Discount Code?</label>
+                <div class="flex gap-2">
+                    <input type="text" id="couponCode" placeholder="Try 'VSFIRST50' or 'SUMMERFIT'" class="flex-1 bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white uppercase tracking-wider placeholder-slate-500 focus:outline-none focus:border-brand-volt">
+                    <button onclick="applyCoupon()" class="px-4 py-2.5 bg-brand-card border border-brand-border hover:border-brand-volt text-brand-volt font-bold text-xs rounded-xl uppercase transition">
+                        Apply
+                    </button>
+                </div>
+                <div id="couponMessage" class="text-[11px] mt-1 font-semibold hidden"></div>
+            </div>
+
+            <!-- Member Details Form -->
+            <div class="space-y-4 mb-6">
+                <div class="flex items-center justify-between">
+                    <h4 class="text-xs font-bold text-white uppercase tracking-wider">Member Details</h4>
+                    <span id="checkoutAuthNote" class="text-[11px] text-slate-400"></span>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <input type="text" id="checkoutFullName" required placeholder="Full Name" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                    <input type="tel" id="checkoutPhone" required placeholder="WhatsApp Number" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                </div>
+                <input type="email" id="checkoutEmail" required placeholder="Email Address (for receipt & workout plan)" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+            </div>
+
+            <!-- Payment Method Tabs -->
+            <div class="space-y-4 mb-6">
+                <h4 class="text-xs font-bold text-white uppercase tracking-wider">Choose Payment Method</h4>
+                <div class="grid grid-cols-3 gap-2">
+                    <button onclick="setPayMethod('upi')" id="payTabUpi" class="py-2.5 px-3 rounded-xl border border-brand-volt bg-brand-volt/10 text-brand-volt text-xs font-bold flex flex-col items-center justify-center gap-1">
+                        <i data-lucide="smartphone" class="w-4 h-4"></i>
+                        <span>Instant UPI</span>
+                    </button>
+                    <button onclick="setPayMethod('card')" id="payTabCard" class="py-2.5 px-3 rounded-xl border border-brand-border bg-brand-dark text-slate-300 text-xs font-bold flex flex-col items-center justify-center gap-1">
+                        <i data-lucide="credit-card" class="w-4 h-4"></i>
+                        <span>Debit / Credit</span>
+                    </button>
+                    <button onclick="setPayMethod('desk')" id="payTabDesk" class="py-2.5 px-3 rounded-xl border border-brand-border bg-brand-dark text-slate-300 text-xs font-bold flex flex-col items-center justify-center gap-1">
+                        <i data-lucide="building" class="w-4 h-4"></i>
+                        <span>Pay At Desk</span>
+                    </button>
+                </div>
+
+                <!-- UPI Container -->
+                <div id="methodUpi" class="bg-brand-dark/80 p-4 rounded-2xl border border-brand-border text-center space-y-3">
+                    <p class="text-xs text-slate-300">Scan QR with Google Pay, PhonePe, Paytm, or BHIM</p>
+                    <div class="inline-block p-3 bg-white rounded-2xl shadow-lg">
+                        <!-- Local UPI QR Code Display -->
+                        <img id="upiQrCodeImg" src="assets/payment-qr.jpeg?v=20261212" alt="Soham Raju UPI QR Code" class="w-40 h-40 mx-auto">
+                    </div>
+                    <div class="text-xs text-slate-400">
+                        Official VPA: <span id="displayUpiVpa" class="text-brand-volt font-mono font-bold select-all">7219100733@fam</span>
+                    </div>
+                    <div class="text-[11px] text-emerald-400 flex items-center justify-center gap-1">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Live QR active • Auto-verification enabled
+                    </div>
+                </div>
+
+                <!-- Card Container -->
+                <div id="methodCard" class="hidden bg-brand-dark/80 p-4 rounded-2xl border border-brand-border space-y-3">
+                    <input type="text" placeholder="Card Number (XXXX XXXX XXXX XXXX)" class="w-full bg-brand-card border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                    <div class="grid grid-cols-2 gap-2">
+                        <input type="text" placeholder="MM / YY" class="w-full bg-brand-card border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                        <input type="password" placeholder="CVV" maxlength="4" class="w-full bg-brand-card border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                    </div>
+                </div>
+
+                <!-- Pay At Desk Container -->
+                <div id="methodDesk" class="hidden bg-brand-dark/80 p-4 rounded-2xl border border-brand-border text-center space-y-2">
+                    <i data-lucide="calendar-check" class="w-8 h-8 text-brand-volt mx-auto"></i>
+                    <h5 class="text-xs font-bold text-white">Reserve Online, Pay When You Arrive</h5>
+                    <p class="text-[11px] text-slate-400">Lock in your current discount rate now. Pay cash/card at the 4th Floor reception desk during your first workout.</p>
+                </div>
+            </div>
+
+            <!-- Action Buttons: Cancel/Close and Authorize & Pay -->
+            <div class="flex items-center gap-3">
+                <button type="button" onclick="closeCheckoutModal()" class="w-1/3 py-3.5 rounded-xl bg-brand-dark hover:bg-brand-card text-slate-300 hover:text-white font-bold text-xs uppercase tracking-wider border border-brand-border transition flex items-center justify-center gap-1.5">
+                    <i data-lucide="x" class="w-4 h-4"></i> Close
+                </button>
+                <button onclick="processPayment()" id="btnProcessPayment" class="w-2/3 py-3.5 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-sm uppercase tracking-wider transition shadow-xl shadow-brand-volt/30 flex items-center justify-center gap-2">
+                    <i data-lucide="lock" class="w-4 h-4"></i>
+                    <span id="btnPayText">Authorize & Pay ₹3,499</span>
+                </button>
+            </div>
+            <p class="text-[10px] text-center text-slate-400 mt-2">Protected by 14-Day Money Back Guarantee • Instant Official Receipt</p>
+        </div>
+    </div>
+
+    <!-- 2. PAYMENT SUCCESS / ADMISSION PASS RECEIPT MODAL -->
+    <div id="successModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-md bg-brand-surface border-2 border-brand-volt rounded-3xl p-6 sm:p-8 shadow-2xl text-center space-y-5 my-8">
+            <!-- Close Button -->
+            <button onclick="closeSuccessModal()" aria-label="Close Receipt" class="absolute top-5 right-5 px-3 py-1.5 rounded-full bg-brand-card hover:bg-red-500/20 text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 text-xs font-bold transition shadow-sm z-10">
+                <i data-lucide="x" class="w-4 h-4 text-red-400"></i> Close
+            </button>
+
+            <div class="w-16 h-16 rounded-full bg-brand-volt/20 border-2 border-brand-volt text-brand-volt flex items-center justify-center mx-auto animate-bounce">
+                <i data-lucide="check" class="w-8 h-8"></i>
+            </div>
+
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-volt">Payment Confirmed</span>
+                <h3 class="text-2xl font-display font-extrabold text-white mt-1">Welcome to VS Fitness!</h3>
+                <p class="text-xs text-slate-300">Your membership is active. Present this digital pass at the 4th Floor reception.</p>
+            </div>
+
+            <!-- Receipt Card -->
+            <div class="bg-brand-card p-5 rounded-2xl border border-brand-border text-left space-y-3 font-mono text-xs">
+                <div class="flex justify-between border-b border-brand-border pb-2">
+                    <span class="text-slate-400">Pass / Member ID:</span>
+                    <span id="recMemberId" class="text-brand-volt font-bold">VS-2026-8942</span>
+                </div>
+                <div class="flex justify-between border-b border-brand-border pb-2">
+                    <span class="text-slate-400">Member Name:</span>
+                    <span id="recMemberName" class="text-white font-bold">Siddharth R.</span>
+                </div>
+                <div class="flex justify-between border-b border-brand-border pb-2">
+                    <span class="text-slate-400">Coaching Program:</span>
+                    <span id="recPlan" class="text-brand-accent font-bold">Pro Transformation</span>
+                </div>
+                <div class="flex justify-between border-b border-brand-border pb-2">
+                    <span class="text-slate-400">Amount Paid:</span>
+                    <span id="recAmount" class="text-white font-bold">₹3,499 (Paid via UPI)</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-slate-400">Valid Club Location:</span>
+                    <span class="text-slate-200">Giripeth / Dharampeth</span>
+                </div>
+            </div>
+
+            <!-- QR code for admission -->
+            <div class="bg-white p-3 rounded-xl inline-block">
+                <img id="recQr" src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=VS-MEMBER-AUTHENTICATED" alt="Member Barcode" class="w-28 h-28 mx-auto">
+            </div>
+
+            <div class="flex gap-2">
+                <button onclick="window.print()" class="flex-1 py-3 rounded-xl bg-brand-card hover:bg-slate-700 text-white font-bold text-xs uppercase border border-brand-border transition flex items-center justify-center gap-1.5">
+                    <i data-lucide="printer" class="w-4 h-4"></i> Print Pass
+                </button>
+                <button onclick="closeSuccessModal()" class="flex-1 py-3 rounded-xl bg-brand-volt text-black font-extrabold text-xs uppercase tracking-wider hover:bg-brand-voltHover transition">
+                    Done
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. FREE 1-DAY VIP PASS GENERATOR MODAL -->
+    <div id="vipModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-lg bg-brand-surface border border-brand-border rounded-3xl p-6 sm:p-8 shadow-2xl my-8">
+            <button onclick="closeVipModal()" class="absolute top-5 right-5 px-3 py-1.5 rounded-full bg-brand-card hover:bg-red-500/20 text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 text-xs font-bold transition shadow-sm z-10">
+                <i data-lucide="x" class="w-4 h-4 text-red-400"></i> Close
+            </button>
+
+            <div class="text-center space-y-2 mb-6">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-volt/10 text-brand-volt text-xs font-bold border border-brand-volt/20">
+                    <i data-lucide="ticket" class="w-4 h-4"></i> 100% Free VIP Day Pass
+                </div>
+                <h3 class="text-2xl font-display font-extrabold text-white">Experience VS Fitness Nagpur</h3>
+                <p class="text-xs text-slate-400">Full facility access, free InBody scan, and trainer workout trial. No credit card required.</p>
+            </div>
+
+            <form id="vipPassForm" onsubmit="generateVipPass(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Your Full Name</label>
+                    <input type="text" id="vipName" required placeholder="e.g. Rohit Sharma" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">WhatsApp Number</label>
+                        <input type="tel" id="vipPhone" required placeholder="e.g. 9876543210" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Preferred Time</label>
+                        <select id="vipTime" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                            <option value="Morning (6 AM - 10 AM)">Morning (6 AM - 10 AM)</option>
+                            <option value="Afternoon (11 AM - 4 PM)">Afternoon (11 AM - 4 PM)</option>
+                            <option value="Evening (5 PM - 9 PM)">Evening (5 PM - 9 PM)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Pass Preview Box (Appears after submission) -->
+                <div id="vipGeneratedCard" class="hidden bg-gradient-to-br from-brand-card to-brand-surface p-5 rounded-2xl border-2 border-brand-volt text-left space-y-3">
+                    <div class="flex items-center justify-between border-b border-brand-border pb-2">
+                        <div class="font-display font-extrabold text-brand-volt text-sm">VS FITNESS VIP GUEST PASS</div>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-brand-volt text-black font-bold uppercase">Active Today</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        <div>
+                            <span class="text-[10px] text-slate-400 block">Guest Name:</span>
+                            <span id="vipCardName" class="font-bold text-white">Rohit Sharma</span>
+                        </div>
+                        <div>
+                            <span class="text-[10px] text-slate-400 block">Pass Code:</span>
+                            <span id="vipCardCode" class="font-mono font-bold text-brand-volt">VIP-NGP-7721</span>
+                        </div>
+                    </div>
+                    <div class="text-[11px] text-slate-300">
+                        Valid at: 4th & 5th Floor, VS Building, Dharampeth / Giripeth, Nagpur.
+                    </div>
+                </div>
+
+                <button type="submit" id="btnGenVip" class="w-full py-3.5 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-xs uppercase tracking-wider transition shadow-lg shadow-brand-volt/20">
+                    Generate My VIP Pass Now
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 5. AUTHENTICATION MODAL (LOGIN & SIGN UP) -->
+    <div id="authModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-md bg-brand-surface border border-brand-border rounded-3xl p-6 sm:p-8 shadow-2xl my-8">
+            <!-- Close Button -->
+            <button onclick="closeAuthModal()" class="absolute top-5 right-5 px-3 py-1.5 rounded-full bg-brand-card hover:bg-red-500/20 text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 text-xs font-bold transition shadow-sm z-10">
+                <i data-lucide="x" class="w-4 h-4 text-red-400"></i> Close
+            </button>
+
+            <!-- Tabs: Login vs Register -->
+            <div class="flex items-center gap-2 p-1 bg-brand-dark rounded-2xl border border-brand-border mb-6 mt-2">
+                <button id="tabAuthLogin" onclick="setAuthTab('login')" class="flex-1 py-2 text-xs font-bold rounded-xl bg-brand-volt text-black transition">
+                    Sign In
+                </button>
+                <button id="tabAuthSignup" onclick="setAuthTab('signup')" class="flex-1 py-2 text-xs font-bold rounded-xl text-slate-400 hover:text-white transition">
+                    Create Account
+                </button>
+            </div>
+
+            <!-- Login View -->
+            <div id="viewAuthLogin" class="space-y-4">
+                <div class="text-left">
+                    <h3 class="text-xl font-display font-extrabold text-white">Sign In to VS Fitness</h3>
+                    <p class="text-xs text-slate-400">Enter your registered email or phone number to access your account.</p>
+                </div>
+
+                <form id="loginForm" onsubmit="handleLogin(event)" class="space-y-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Email / WhatsApp Number</label>
+                        <input type="text" id="loginEmail" required placeholder="example@vsfitness.com or phone" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Password</label>
+                        <input type="password" id="loginPassword" required placeholder="••••••••" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                    </div>
+                    <div id="loginError" class="text-xs text-red-400 font-semibold hidden"></div>
+
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-xs uppercase tracking-wider transition shadow-lg shadow-brand-volt/20 flex items-center justify-center gap-2">
+                        <span>Sign In</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Sign Up View -->
+            <div id="viewAuthSignup" class="space-y-4 hidden">
+                <div class="text-left">
+                    <h3 class="text-xl font-display font-extrabold text-white">Create Member Account</h3>
+                    <p class="text-xs text-slate-400">Join 450+ transformed Nagpur lifters at VS Fitness Club.</p>
+                </div>
+
+                <form id="signupForm" onsubmit="handleSignup(event)" class="space-y-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Full Name</label>
+                        <input type="text" id="signupName" required placeholder="Rohit Sharma" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                    </div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">WhatsApp Number</label>
+                            <input type="tel" id="signupPhone" required placeholder="9876543210" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Fitness Goal</label>
+                            <select id="signupGoal" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2.5 text-xs text-slate-200 focus:outline-none focus:border-brand-volt">
+                                <option value="Fat Loss">Fat Loss & Shred</option>
+                                <option value="Muscle Hypertrophy">Muscle Gain</option>
+                                <option value="Strength">Powerlifting</option>
+                                <option value="General Health">Fitness & Mobility</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Email Address</label>
+                        <input type="email" id="signupEmail" required placeholder="name@domain.com" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Create Password</label>
+                        <input type="password" id="signupPassword" required minlength="6" placeholder="At least 6 characters" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-brand-volt">
+                    </div>
+
+                    <div id="signupError" class="text-xs text-red-400 font-semibold hidden"></div>
+
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-volt hover:bg-brand-voltHover text-black font-extrabold text-xs uppercase tracking-wider transition shadow-lg shadow-brand-volt/20 flex items-center justify-center gap-2">
+                        <span>Create My Account & Get Day Pass</span>
+                        <i data-lucide="check" class="w-4 h-4"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. ADMIN DASHBOARD & MANAGEMENT PANEL -->
+    <div id="adminModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-4xl bg-brand-surface border-2 border-amber-500/60 rounded-3xl p-6 sm:p-8 shadow-2xl my-8 space-y-6">
+            <!-- Close Button -->
+            <button onclick="closeAdminModal()" aria-label="Close Admin" class="absolute top-5 right-5 px-3 py-1.5 rounded-full bg-brand-card hover:bg-red-500/20 text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 text-xs font-bold transition shadow-sm z-10">
+                <i data-lucide="x" class="w-4 h-4 text-red-400"></i> Close Admin
+            </button>
+
+            <!-- Admin Header -->
+            <div class="border-b border-brand-border pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500/10 border border-amber-500/40 flex items-center justify-center text-amber-400">
+                        <i data-lucide="shield-alert" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h3 class="text-xl font-display font-extrabold text-white">VS Fitness Management Portal</h3>
+                            <span class="px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-400 text-[10px] font-bold uppercase tracking-wider border border-amber-500/30">Admin Master</span>
+                        </div>
+                        <p class="text-xs text-slate-400">Live price controller, coupon creator, urgency banner & admission orders ledger.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Admin Navigation Tabs -->
+            <div class="flex items-center gap-2 overflow-x-auto pb-2 border-b border-brand-border">
+                <button id="adminTabBtnPricing" onclick="setAdminTab('pricing')" class="px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 text-black flex items-center gap-1.5 whitespace-nowrap">
+                    <i data-lucide="badge-indian-rupee" class="w-4 h-4"></i> Live Pricing & Plans
+                </button>
+                <button id="adminTabBtnCoupons" onclick="setAdminTab('coupons')" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 whitespace-nowrap">
+                    <i data-lucide="tag" class="w-4 h-4"></i> Coupons & Discounts
+                </button>
+                <button id="adminTabBtnOrders" onclick="setAdminTab('orders')" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 whitespace-nowrap">
+                    <i data-lucide="users" class="w-4 h-4"></i> Members & Payments
+                </button>
+                <button id="adminTabBtnUsers" onclick="setAdminTab('users')" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 whitespace-nowrap">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-amber-400"></i> User Roles & Admins
+                </button>
+                <button id="adminTabBtnSettings" onclick="setAdminTab('settings')" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 whitespace-nowrap">
+                    <i data-lucide="bell-ring" class="w-4 h-4"></i> Urgency & Club Info
+                </button>
+            </div>
+
+            <!-- TAB 1: PRICING CONTROLLER -->
+            <div id="adminTabPricing" class="space-y-6">
+                <div class="bg-brand-card/50 p-4 rounded-2xl border border-brand-border">
+                    <h4 class="text-sm font-bold text-white flex items-center gap-2">
+                        <i data-lucide="sliders" class="w-4 h-4 text-brand-volt"></i> Live Price Controller
+                    </h4>
+                    <p class="text-xs text-slate-400 mt-1">Changes made here instantly update the live pricing cards, quarterly calculations, and checkout modal prices on the website.</p>
+                </div>
+
+                <form onsubmit="saveAdminPricing(event)" class="space-y-6">
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <!-- Tier 1 Editor -->
+                        <div class="bg-brand-card p-4 rounded-2xl border border-brand-border space-y-3">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-slate-400 block">Tier 1: Starter Floor</span>
+                            <div>
+                                <label class="text-[11px] text-slate-400 block mb-1">Plan Title</label>
+                                <input type="text" id="admTier1Title" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-white">
+                            </div>
+                            <div>
+                                <label class="text-[11px] text-slate-400 block mb-1">Monthly Price (₹)</label>
+                                <input type="number" id="admTier1Monthly" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-brand-volt font-bold">
+                            </div>
+                            <div>
+                                <label class="text-[11px] text-slate-400 block mb-1">Quarterly (3-Mo) Price (₹)</label>
+                                <input type="number" id="admTier1Quarterly" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-brand-volt font-bold">
+                            </div>
+                        </div>
+
+                        <!-- Tier 2 Editor -->
+                        <div class="bg-brand-card p-4 rounded-2xl border border-brand-volt/50 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-volt block">Tier 2: Pro Coaching</span>
+                                <span class="text-[10px] bg-brand-volt text-black px-1.5 py-0.5 rounded font-bold">Featured</span>
+                            </div>
+                            <div>
+                                <label class="text-[11px] text-slate-400 block mb-1">Plan Title</label>
+                                <input type="text" id="admTier2Title" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-white">
+                            </div>
+                            <div>
+                                <label class="text-[11px] text-slate-400 block mb-1">Monthly Price (₹)</label>
+                                <input type="number" id="admTier2Monthly" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-brand-volt font-bold">
+                            </div>
+                            <div>
+                                <label class="text-[11px] text-slate-400 block mb-1">Quarterly (3-Mo) Price (₹)</label>
+                                <input type="number" id="admTier2Quarterly" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-brand-volt font-bold">
+                            </div>
+                        </div>
+
+                        <!-- Tier 3 Editor -->
+                        <div class="bg-brand-card p-4 rounded-2xl border border-brand-border space-y-3">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-brand-accent block">Tier 3: Elite VIP</span>
+                            <div>
+                                <label class="text-[11px] text-slate-400 block mb-1">Plan Title</label>
+                                <input type="text" id="admTier3Title" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-white">
+                            </div>
+                            <div>
+                                <label class="text-[11px] text-slate-400 block mb-1">Monthly Price (₹)</label>
+                                <input type="number" id="admTier3Monthly" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-brand-accent font-bold">
+                            </div>
+                            <div>
+                                <label class="text-[11px] text-slate-400 block mb-1">Quarterly (3-Mo) Price (₹)</label>
+                                <input type="number" id="admTier3Quarterly" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-brand-accent font-bold">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-end gap-3">
+                        <button type="submit" class="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-extrabold text-xs uppercase tracking-wider transition shadow-lg shadow-amber-500/20 flex items-center gap-2">
+                            <i data-lucide="save" class="w-4 h-4"></i> Save & Deploy New Prices Live
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- TAB 2: COUPONS MANAGER -->
+            <div id="adminTabCoupons" class="space-y-6 hidden">
+                <div class="grid md:grid-cols-12 gap-6">
+                    <!-- Create Coupon Form -->
+                    <div class="md:col-span-5 bg-brand-card p-5 rounded-2xl border border-brand-border space-y-4">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-white">Create New Coupon Code</h4>
+                        <form onsubmit="addAdminCoupon(event)" class="space-y-3">
+                            <div>
+                                <label class="text-[11px] text-slate-300 block mb-1">Coupon Code (Uppercase)</label>
+                                <input type="text" id="newCouponCode" required placeholder="e.g. DIWALI50" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-white uppercase focus:outline-none focus:border-amber-400">
+                            </div>
+                            <div class="grid grid-cols-2 gap-2">
+                                <div>
+                                    <label class="text-[11px] text-slate-300 block mb-1">Discount Type</label>
+                                    <select id="newCouponType" class="w-full bg-brand-dark border border-brand-border rounded-xl px-2 py-2 text-xs text-white">
+                                        <option value="percent">Percentage (%)</option>
+                                        <option value="flat">Flat Rupees (₹)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="text-[11px] text-slate-300 block mb-1">Value</label>
+                                    <input type="number" id="newCouponValue" required placeholder="50 or 500" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-amber-400">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="text-[11px] text-slate-300 block mb-1">Description</label>
+                                <input type="text" id="newCouponDesc" placeholder="e.g. Festival Season Offer" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3 py-2 text-xs text-white">
+                            </div>
+                            <button type="submit" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-extrabold text-xs uppercase tracking-wider transition">
+                                Add Promo Code
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Active Coupons List -->
+                    <div class="md:col-span-7 bg-brand-card p-5 rounded-2xl border border-brand-border space-y-4">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-white">Active Promo Codes</h4>
+                        <div id="adminCouponsList" class="space-y-2 max-h-72 overflow-y-auto pr-1">
+                            <!-- Injected dynamically -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 3: MEMBERS & PAYMENTS LEDGER -->
+            <div id="adminTabOrders" class="space-y-4 hidden">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-white">Registered Members & Admission Ledger</h4>
+                        <p class="text-[11px] text-slate-400">All checkout orders, UPI receipts, and desk reservations.</p>
+                    </div>
+                    <button onclick="exportOrdersCSV()" class="px-3 py-1.5 bg-brand-card border border-brand-border rounded-xl text-xs font-bold text-slate-300 hover:text-white flex items-center gap-1.5">
+                        <i data-lucide="download" class="w-3.5 h-3.5"></i> Export Ledger
+                    </button>
+                </div>
+
+                <div class="overflow-x-auto bg-brand-card rounded-2xl border border-brand-border">
+                    <table class="w-full text-left text-xs">
+                        <thead class="bg-brand-dark/80 text-slate-400 uppercase text-[10px] tracking-wider border-b border-brand-border">
+                            <tr>
+                                <th class="p-3">Member ID</th>
+                                <th class="p-3">Client Name</th>
+                                <th class="p-3">Phone</th>
+                                <th class="p-3">Plan Enrolled</th>
+                                <th class="p-3">Paid Amount</th>
+                                <th class="p-3">Method</th>
+                                <th class="p-3">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminOrdersTableBody" class="divide-y divide-brand-border text-slate-300">
+                            <!-- Injected dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB 4: URGENCY BAR & GYM SETTINGS -->
+            <div id="adminTabSettings" class="space-y-6 hidden">
+                <form onsubmit="saveAdminGymSettings(event)" class="space-y-4 bg-brand-card p-6 rounded-2xl border border-brand-border">
+                    <div>
+                        <label class="text-xs font-bold text-white block mb-1">Top Announcement / Urgency Text</label>
+                        <input type="text" id="admAlertText" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white">
+                        <span class="text-[10px] text-slate-400 mt-1 block">Displays on the red/amber top bar across all pages.</span>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-xs font-bold text-white block mb-1">Remaining Coaching Slots</label>
+                            <input type="number" id="admSlotsRemaining" min="1" max="50" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-brand-volt font-bold">
+                        </div>
+                        <div>
+                            <label class="text-xs font-bold text-white block mb-1">Primary WhatsApp Contact</label>
+                            <input type="text" id="admPhone" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="text-xs font-bold text-white block mb-1">Operational Hours</label>
+                        <input type="text" id="admTimings" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-xs text-white">
+                    </div>
+
+                    <div class="flex justify-end pt-2">
+                        <button type="submit" class="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-extrabold text-xs uppercase tracking-wider transition">
+                            Save Club Information
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. MEMBER PORTAL & DIGITAL PASS MODAL -->
+    <div id="memberModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-md bg-brand-surface border border-brand-volt rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6 my-8">
+            <!-- Close Button -->
+            <button onclick="closeMemberModal()" class="absolute top-5 right-5 px-3 py-1.5 rounded-full bg-brand-card hover:bg-red-500/20 text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 text-xs font-bold transition shadow-sm z-10">
+                <i data-lucide="x" class="w-4 h-4 text-red-400"></i> Close
+            </button>
+
+            <!-- Digital Pass Card -->
+            <div class="bg-gradient-to-br from-brand-card to-brand-surface p-6 rounded-3xl border-2 border-brand-volt shadow-xl space-y-4 text-left relative overflow-hidden">
+                <div class="flex items-center justify-between border-b border-brand-border pb-3">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 rounded-lg bg-brand-volt text-black flex items-center justify-center font-bebas text-lg font-bold">VS</div>
+                        <span class="font-display font-extrabold text-white text-sm">VS FITNESS MEMBER PASS</span>
+                    </div>
+                    <span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 text-[10px] font-bold uppercase tracking-wider border border-emerald-500/30">Active VIP</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3 text-xs">
+                    <div>
+                        <span class="text-[10px] text-slate-400 block uppercase font-semibold">Member Name</span>
+                        <div id="memCardName" class="font-bold text-white text-sm mt-0.5">Rohit Verma</div>
+                    </div>
+                    <div>
+                        <span class="text-[10px] text-slate-400 block uppercase font-semibold">Member ID</span>
+                        <div id="memCardId" class="font-mono font-bold text-brand-volt text-sm mt-0.5">VS-MEM-8921</div>
+                    </div>
+                    <div>
+                        <span class="text-[10px] text-slate-400 block uppercase font-semibold">Enrolled Plan</span>
+                        <div id="memCardPlan" class="font-semibold text-slate-200 mt-0.5">Pro Coaching</div>
+                    </div>
+                    <div>
+                        <span class="text-[10px] text-slate-400 block uppercase font-semibold">Assigned Coach</span>
+                        <div id="memCardCoach" class="font-semibold text-brand-accent mt-0.5">Vikram Sharma, CSCS</div>
+                    </div>
+                </div>
+
+                <!-- QR code -->
+                <div class="pt-3 border-t border-brand-border flex items-center justify-between">
+                    <div>
+                        <div class="text-[11px] text-slate-300 font-semibold">4th & 5th Floor, Giripeth</div>
+                        <div class="text-[10px] text-slate-500">Scan at entrance scanner</div>
+                    </div>
+                    <div class="p-1.5 bg-white rounded-lg">
+                        <img id="memCardQr" src="https://api.qrserver.com/v1/create-qr-code/?size=64x64&data=VS-MEM-PASS-VERIFIED" alt="Member QR" class="w-14 h-14">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Member Action Buttons -->
+            <div class="flex gap-2">
+                <button onclick="window.print()" class="flex-1 py-3 rounded-xl bg-brand-card hover:bg-slate-700 text-white font-bold text-xs uppercase border border-brand-border transition flex items-center justify-center gap-1.5">
+                    <i data-lucide="printer" class="w-4 h-4"></i> Print Pass
+                </button>
+                <button onclick="handleLogout()" class="py-3 px-4 rounded-xl bg-red-500/10 hover:bg-red-500/20 text-red-400 font-bold text-xs uppercase border border-red-500/30 transition flex items-center justify-center gap-1.5">
+                    <i data-lucide="log-out" class="w-4 h-4"></i> Logout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. FLOATING QUICK WHATSAPP BUTTON -->
+    <a href="https://wa.me/919579716331?text=Hello%20VS%20Fitness%20Club!%20I%20want%20details%20on%20joining%20coaching%20in%20Dharampeth." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 bg-emerald-500 hover:bg-emerald-400 text-white p-3.5 rounded-full shadow-2xl shadow-emerald-500/40 hover:scale-110 transition flex items-center justify-center group" aria-label="WhatsApp Us">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+        <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 text-xs font-bold pl-0 group-hover:pl-2">
+            Chat with Coach
+        </span>
+    </a>
+
+    <!-- Custom JavaScript -->
+    <script src="app.js?v=20261212"></script>
+    <script>
+        if (typeof lucide !== 'undefined') {
+            lucide.createIcons();
+        }
+    </script>
+</body>
+</html>
