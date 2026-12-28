@@ -1,28 +1,11 @@
-/* VS FITNESS CLUB - CUSTOM HIGH-CONVERSION STYLES */
+/* VS FITNESS CLUB - BONE & OXBLOOD EDITORIAL HIGH-FASHION THEME */
 
 /* Prevent horizontal overflow on all devices while preserving sticky header */
 html, body {
     overflow-x: clip;
     max-width: 100%;
-}
-
-img,
-svg {
-    max-width: 100%;
-}
-
-section,
-header,
-.hero-grid,
-.hero-copy,
-.hero-visual {
-    min-width: 0;
-}
-
-.hero-heading {
-    font-size: clamp(2.25rem, 3.5vw, 2.75rem) !important;
-    letter-spacing: -0.07em !important;
-    overflow-wrap: anywhere;
+    background-color: #EFEAE2;
+    color: #1A1614;
 }
 
 @supports not (overflow-x: clip) {
@@ -31,7 +14,7 @@ header,
     }
 }
 
-/* Mobile-only comfort rules (desktop remains 100% untouched) */
+/* Mobile-only comfort rules & automatic device ratio tuning */
 @media (max-width: 767px) {
     html[data-device="mobile"] body {
         -webkit-text-size-adjust: 100%;
@@ -39,92 +22,81 @@ header,
     html[data-device="mobile"] section {
         overflow-x: clip;
     }
-
-    #topUrgencyBar {
-        flex-wrap: wrap;
-        gap: 0.35rem 0.5rem;
-    }
-
-    #topUrgencyBar > span:nth-child(2) {
-        min-width: 0;
-    }
-
-    .hero-grid {
-        gap: 2.5rem;
-    }
-
-    .hero-heading {
-        font-size: clamp(1.5rem, 6.5vw, 3.25rem) !important;
-    }
 }
 
-/* Keep the two-column hero from squeezing at laptop widths. */
-@media (min-width: 1024px) and (max-width: 1279px) {
-    .hero-grid {
-        grid-template-columns: minmax(0, 1fr) !important;
-    }
-
-    .hero-grid > .hero-copy,
-    .hero-grid > .hero-visual {
-        grid-column: auto !important;
-    }
-
-    .hero-visual {
-        width: min(100%, 48rem);
-        margin-inline: auto;
-    }
-
-    .hero-heading {
-        font-size: 2.75rem !important;
-    }
-}
-
-@media (min-width: 768px) and (max-width: 1023px) {
-    .hero-heading {
-        font-size: clamp(2.25rem, 5.5vw, 2.75rem) !important;
-    }
-}
-
-@media (max-width: 380px) {
-    .brand-name > span,
-    .brand-location {
-        display: none;
-    }
-
-    .brand-lockup {
-        gap: 0.65rem;
-        padding-right: 0.75rem;
-    }
-}
-
-/* Smooth glass and neon highlights */
+/* Editorial Bone & Oxblood Selection */
 ::selection {
-    background-color: #D4FF00;
-    color: #000000;
+    background-color: #6E1F2B;
+    color: #EFEAE2;
 }
 
-/* Custom Scrollbar */
+/* Custom Editorial Scrollbar */
 ::-webkit-scrollbar {
     width: 8px;
 }
 ::-webkit-scrollbar-track {
-    background: #08090C;
+    background: #EFEAE2;
 }
 ::-webkit-scrollbar-thumb {
-    background: #232734;
+    background: #C8BFB2;
     border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-    background: #D4FF00;
+    background: #6E1F2B;
 }
 
-/* Glowing text and borders */
+/* Editorial Atmospheric Gradients */
+.editorial-hero-bg {
+    background: radial-gradient(90% 70% at 15% 15%, rgba(110, 31, 43, 0.08) 0%, rgba(239, 234, 226, 0) 60%),
+                radial-gradient(75% 65% at 85% 80%, rgba(158, 52, 67, 0.07) 0%, rgba(239, 234, 226, 0) 60%),
+                linear-gradient(180deg, #EFEAE2 0%, #E9E2D7 100%);
+}
+
+.oxblood-gradient {
+    background: linear-gradient(135deg, #6E1F2B 0%, #962E3E 55%, #4A121B 100%);
+}
+
+/* Glowing Oxblood & Bone Accents */
 .glow-volt {
-    box-shadow: 0 0 25px rgba(212, 255, 0, 0.25);
+    box-shadow: 0 12px 30px -8px rgba(110, 31, 43, 0.28);
 }
 
 .glow-accent {
-    box-shadow: 0 0 25px rgba(0, 240, 255, 0.25);
+    box-shadow: 0 12px 30px -8px rgba(26, 22, 20, 0.18);
+}
+
+/* Universal Button Hover Animation (Every button on the site) */
+button,
+a[class*="rounded-xl"],
+a[class*="rounded-full"] {
+    position: relative;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                background-color 0.25s ease,
+                border-color 0.25s ease,
+                color 0.25s ease,
+                filter 0.25s ease;
+    will-change: transform;
+}
+
+button:not(:disabled):hover,
+a[class*="rounded-xl"]:hover,
+a[class*="rounded-full"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px -6px rgba(110, 31, 43, 0.24);
+}
+
+button:not(:disabled):active,
+a[class*="rounded-xl"]:active,
+a[class*="rounded-full"]:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: 0 4px 10px -4px rgba(110, 31, 43, 0.2);
+}
+
+/* Keep fixed/close buttons aligned on hover without shifting position off-anchor */
+button[aria-label*="Close"]:hover,
+button[aria-label="Close Toast"]:hover {
+    transform: scale(1.06);
 }
 
 /* Before & After Interactive Slider */
@@ -152,21 +124,21 @@ header,
 }
 
 .shimmer-badge {
-    background: linear-gradient(90deg, rgba(212, 255, 0, 0.1) 0%, rgba(212, 255, 0, 0.4) 50%, rgba(212, 255, 0, 0.1) 100%);
+    background: linear-gradient(90deg, rgba(110, 31, 43, 0.08) 0%, rgba(110, 31, 43, 0.24) 50%, rgba(110, 31, 43, 0.08) 100%);
     background-size: 200% 100%;
     animation: shimmer 3s infinite linear;
 }
 
-/* Luxury Interactive Program Cards */
+/* Luxury Editorial Program Cards */
 .program-card {
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     position: relative;
-    background: radial-gradient(120% 120% at 50% 0%, #171b26 0%, #0e1017 100%);
+    background: linear-gradient(160deg, #FAF8F4 0%, #EFEAE2 100%);
 }
 
 .program-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 20px 40px -15px rgba(212, 255, 0, 0.22), 0 0 0 1px rgba(212, 255, 0, 0.6);
+    box-shadow: 0 22px 44px -14px rgba(110, 31, 43, 0.22), 0 0 0 1px rgba(110, 31, 43, 0.65);
 }
 
 .program-card::after {
@@ -176,7 +148,7 @@ header,
     left: 0;
     right: 0;
     height: 3px;
-    background: linear-gradient(90deg, #D4FF00, #00F0FF);
+    background: linear-gradient(90deg, #6E1F2B, #A43848, #1A1614);
     opacity: 0;
     transform: scaleX(0);
     transform-origin: center;
@@ -202,7 +174,7 @@ header,
     transform: translateX(-50%) scaleX(0);
     width: 20px;
     height: 2px;
-    background: #D4FF00;
+    background: #6E1F2B;
     border-radius: 9999px;
     transition: transform 0.25s ease, opacity 0.25s ease;
     opacity: 0;

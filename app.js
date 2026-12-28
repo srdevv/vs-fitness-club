@@ -187,14 +187,14 @@ function setBillingCycle(cycle) {
 
     if (cycle === 'quarterly') {
         btnQuarterly.classList.add('bg-brand-volt', 'text-black');
-        btnQuarterly.classList.remove('text-slate-300');
+        btnQuarterly.classList.remove('text-[#3D3530]');
         btnMonthly.classList.remove('bg-brand-volt', 'text-black');
-        btnMonthly.classList.add('text-slate-300');
+        btnMonthly.classList.add('text-[#3D3530]');
     } else {
         btnMonthly.classList.add('bg-brand-volt', 'text-black');
-        btnMonthly.classList.remove('text-slate-300');
+        btnMonthly.classList.remove('text-[#3D3530]');
         btnQuarterly.classList.remove('bg-brand-volt', 'text-black');
-        btnQuarterly.classList.add('text-slate-300');
+        btnQuarterly.classList.add('text-[#3D3530]');
     }
 
     renderLivePricing();
@@ -300,11 +300,11 @@ function setPayMethod(method) {
         if (tabs[key] && containers[key]) {
             if (key === method) {
                 tabs[key].classList.add('border-brand-volt', 'bg-brand-volt/10', 'text-brand-volt');
-                tabs[key].classList.remove('border-brand-border', 'bg-brand-dark', 'text-slate-300');
+                tabs[key].classList.remove('border-brand-border', 'bg-brand-dark', 'text-[#3D3530]');
                 containers[key].classList.remove('hidden');
             } else {
                 tabs[key].classList.remove('border-brand-volt', 'bg-brand-volt/10', 'text-brand-volt');
-                tabs[key].classList.add('border-brand-border', 'bg-brand-dark', 'text-slate-300');
+                tabs[key].classList.add('border-brand-border', 'bg-brand-dark', 'text-[#3D3530]');
                 containers[key].classList.add('hidden');
             }
         }
@@ -446,13 +446,13 @@ function setAuthTab(tab) {
     const viewSignup = document.getElementById('viewAuthSignup');
 
     if (tab === 'signup') {
-        btnSignup.className = 'flex-1 py-2 text-xs font-bold rounded-xl bg-brand-volt text-black transition';
-        btnLogin.className = 'flex-1 py-2 text-xs font-bold rounded-xl text-slate-400 hover:text-white transition';
+        btnSignup.className = 'flex-1 py-2 text-xs font-bold rounded-xl bg-brand-volt text-[#EFEAE2] transition';
+        btnLogin.className = 'flex-1 py-2 text-xs font-bold rounded-xl text-[#6A5F59] hover:text-[#1A1614] transition';
         viewSignup.classList.remove('hidden');
         viewLogin.classList.add('hidden');
     } else {
-        btnLogin.className = 'flex-1 py-2 text-xs font-bold rounded-xl bg-brand-volt text-black transition';
-        btnSignup.className = 'flex-1 py-2 text-xs font-bold rounded-xl text-slate-400 hover:text-white transition';
+        btnLogin.className = 'flex-1 py-2 text-xs font-bold rounded-xl bg-brand-volt text-[#EFEAE2] transition';
+        btnSignup.className = 'flex-1 py-2 text-xs font-bold rounded-xl text-[#6A5F59] hover:text-[#1A1614] transition';
         viewLogin.classList.remove('hidden');
         viewSignup.classList.add('hidden');
     }
@@ -569,23 +569,23 @@ function renderAuthUI() {
     if (u) {
         if (u.role === 'admin') {
             desktopContainer.innerHTML = `
-                <button onclick="openAdminModal()" class="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 text-amber-400 text-[10px] sm:text-xs font-bold uppercase tracking-wider flex items-center gap-1 sm:gap-1.5 transition whitespace-nowrap">
+                <button onclick="openAdminModal()" class="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-brand-volt/15 hover:bg-brand-volt/25 border border-brand-volt/40 text-brand-volt text-[10px] sm:text-xs font-bold uppercase tracking-wider flex items-center gap-1 sm:gap-1.5 transition whitespace-nowrap">
                     <i data-lucide="shield-alert" class="w-3.5 h-3.5"></i> <span>Admin<span class="hidden sm:inline"> Panel</span></span>
                 </button>
                 <div class="flex items-center gap-1.5 sm:gap-2 bg-brand-surface border border-brand-border px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-xl text-[10px] sm:text-xs whitespace-nowrap">
-                    <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-                    <span class="hidden sm:inline font-bold text-white">${u.name.split(' ')[0]}</span>
-                    <button onclick="handleLogout()" class="text-slate-400 hover:text-red-400 sm:ml-0.5" title="Logout">
+                    <span class="w-2 h-2 rounded-full bg-brand-volt"></span>
+                    <span class="hidden sm:inline font-bold text-[#1A1614]">${u.name.split(' ')[0]}</span>
+                    <button onclick="handleLogout()" class="text-[#6A5F59] hover:text-brand-volt sm:ml-0.5" title="Logout">
                         <i data-lucide="log-out" class="w-3 h-3"></i>
                     </button>
                 </div>
             `;
             if (mobileContainer) {
                 mobileContainer.innerHTML = `
-                    <button onclick="openAdminModal()" class="w-full py-2.5 rounded-xl bg-amber-500 text-black font-extrabold text-xs uppercase flex items-center justify-center gap-2">
+                    <button onclick="openAdminModal()" class="w-full py-2.5 rounded-xl bg-[#6E1F2B] text-[#EFEAE2] font-extrabold text-xs uppercase flex items-center justify-center gap-2">
                         <i data-lucide="shield-alert" class="w-4 h-4"></i> Admin Panel
                     </button>
-                    <button onclick="handleLogout()" class="w-full py-2 rounded-xl bg-brand-dark border border-brand-border text-slate-300 text-xs font-bold">
+                    <button onclick="handleLogout()" class="w-full py-2 rounded-xl bg-brand-dark border border-brand-border text-[#3D3530] text-xs font-bold">
                         Logout (${u.name.split(' ')[0]})
                     </button>
                 `;
@@ -596,19 +596,19 @@ function renderAuthUI() {
                     <i data-lucide="user" class="w-3.5 h-3.5"></i> <span>My Pass</span>
                 </button>
                 <div class="flex items-center gap-1.5 sm:gap-2 bg-brand-surface border border-brand-border px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-xl text-[10px] sm:text-xs whitespace-nowrap">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                    <span class="hidden sm:inline font-bold text-white">${u.name.split(' ')[0]}</span>
-                    <button onclick="handleLogout()" class="text-slate-400 hover:text-red-400 sm:ml-0.5" title="Logout">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                    <span class="hidden sm:inline font-bold text-[#1A1614]">${u.name.split(' ')[0]}</span>
+                    <button onclick="handleLogout()" class="text-[#6A5F59] hover:text-brand-volt sm:ml-0.5" title="Logout">
                         <i data-lucide="log-out" class="w-3 h-3"></i>
                     </button>
                 </div>
             `;
             if (mobileContainer) {
                 mobileContainer.innerHTML = `
-                    <button onclick="openMemberModal()" class="w-full py-2.5 rounded-xl bg-brand-volt text-black font-extrabold text-xs uppercase flex items-center justify-center gap-2">
+                    <button onclick="openMemberModal()" class="w-full py-2.5 rounded-xl bg-brand-volt text-[#EFEAE2] font-extrabold text-xs uppercase flex items-center justify-center gap-2">
                         <i data-lucide="user" class="w-4 h-4"></i> My Member Pass
                     </button>
-                    <button onclick="handleLogout()" class="w-full py-2 rounded-xl bg-brand-dark border border-brand-border text-slate-300 text-xs font-bold">
+                    <button onclick="handleLogout()" class="w-full py-2 rounded-xl bg-brand-dark border border-brand-border text-[#3D3530] text-xs font-bold">
                         Logout (${u.name.split(' ')[0]})
                     </button>
                 `;
@@ -616,20 +616,20 @@ function renderAuthUI() {
         }
     } else {
         desktopContainer.innerHTML = `
-            <button onclick="openAuthModal('login')" class="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl border border-brand-border text-slate-300 hover:text-white hover:border-slate-500 text-[10px] sm:text-xs font-bold uppercase tracking-wider flex items-center gap-1 transition whitespace-nowrap">
-                <i data-lucide="log-in" class="w-3 h-3 sm:w-3.5 sm:h-3.5"></i> <span>Sign In</span>
+            <button onclick="openAuthModal('login')" class="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl border border-brand-border text-[#3D3530] hover:text-[#6E1F2B] hover:border-brand-volt/50 text-[10px] sm:text-xs font-bold uppercase tracking-wider flex items-center gap-1 transition whitespace-nowrap">
+                <i data-lucide="log-in" class="hidden sm:inline-block w-3.5 h-3.5"></i> <span>Sign In</span>
             </button>
-            <button onclick="openAuthModal('signup')" class="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-brand-card hover:bg-brand-surface border border-brand-volt/40 text-brand-volt text-[10px] sm:text-xs font-bold uppercase tracking-wider transition whitespace-nowrap">
+            <button onclick="openAuthModal('signup')" class="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-brand-card hover:bg-brand-volt hover:text-[#EFEAE2] border border-brand-volt/40 text-brand-volt text-[10px] sm:text-xs font-bold uppercase tracking-wider transition whitespace-nowrap">
                 <span>Register</span>
             </button>
         `;
         if (mobileContainer) {
             mobileContainer.innerHTML = `
                 <div class="grid grid-cols-2 gap-2">
-                    <button onclick="openAuthModal('login')" class="py-2.5 rounded-xl border border-brand-border text-slate-300 font-bold text-xs uppercase text-center">
+                    <button onclick="openAuthModal('login')" class="py-2.5 rounded-xl border border-brand-border text-[#3D3530] font-bold text-xs uppercase text-center">
                         Sign In
                     </button>
-                    <button onclick="openAuthModal('signup')" class="py-2.5 rounded-xl bg-brand-volt text-black font-extrabold text-xs uppercase text-center">
+                    <button onclick="openAuthModal('signup')" class="py-2.5 rounded-xl bg-brand-volt text-[#EFEAE2] font-extrabold text-xs uppercase text-center">
                         Register
                     </button>
                 </div>
@@ -671,10 +671,10 @@ function setAdminTab(tab) {
         const content = document.getElementById(`adminTab${capitalize(t)}`);
         if (btn && content) {
             if (t === tab) {
-                btn.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 text-black flex items-center gap-1.5 whitespace-nowrap';
+                btn.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-[#6E1F2B] text-[#EFEAE2] flex items-center gap-1.5 whitespace-nowrap';
                 content.classList.remove('hidden');
             } else {
-                btn.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-300 hover:text-white border border-brand-border flex items-center gap-1.5 whitespace-nowrap';
+                btn.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-[#3D3530] hover:text-[#1A1614] border border-brand-border flex items-center gap-1.5 whitespace-nowrap';
                 content.classList.add('hidden');
             }
         }
@@ -712,7 +712,7 @@ function renderAdminUsers() {
     if (statDisabled) statDisabled.textContent = disabled;
 
     if (filtered.length === 0) {
-        tbody.innerHTML = `<div class="p-6 text-center text-slate-500 text-sm">No accounts found.</div>`;
+        tbody.innerHTML = `<div class="p-6 text-center text-[#7A6F68] text-sm">No accounts found.</div>`;
         return;
     }
 
@@ -727,7 +727,7 @@ function renderAdminUsers() {
 
         let actions = '';
         if (isCurrentAdmin) {
-            actions = `<span class="text-slate-500 text-[10px] italic">You (Owner)</span>`;
+            actions = `<span class="text-[#7A6F68] text-[10px] italic">You (Owner)</span>`;
         } else {
             const disableBtn = u.disabled
                 ? `<button onclick="toggleUserDisable('${identifier}', false)" title="Enable Account" class="p-1.5 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/30 text-emerald-400 border border-emerald-500/20 transition" title="Enable">✅</button>`
@@ -735,7 +735,7 @@ function renderAdminUsers() {
 
             const roleBtn = u.role !== 'admin'
                 ? `<button onclick="toggleUserRole('${identifier}', 'admin')" title="Make Admin" class="p-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500/30 text-amber-400 border border-amber-500/20 transition">⚡</button>`
-                : `<button onclick="toggleUserRole('${identifier}', 'member')" title="Remove Admin" class="p-1.5 rounded-lg bg-slate-500/10 hover:bg-slate-500/30 text-slate-400 border border-slate-500/20 transition">👤</button>`;
+                : `<button onclick="toggleUserRole('${identifier}', 'member')" title="Remove Admin" class="p-1.5 rounded-lg bg-slate-500/10 hover:bg-slate-500/30 text-[#6A5F59] border border-slate-500/20 transition">👤</button>`;
 
             const deleteBtn = `<button onclick="deleteUserAccount('${identifier}')" title="Delete Account" class="p-1.5 rounded-lg bg-red-500/10 hover:bg-red-500/30 text-red-400 border border-red-500/20 transition">🗑️</button>`;
 
@@ -745,15 +745,15 @@ function renderAdminUsers() {
         return `
         <div class="grid grid-cols-12 gap-2 px-4 py-3 items-center hover:bg-brand-dark/60 transition ${u.disabled ? 'opacity-50' : ''}">
             <div class="col-span-3">
-                <div class="text-xs font-bold text-white truncate">${u.name || '—'}</div>
-                <div class="text-[10px] text-slate-500 mt-0.5">${u.memberId || 'No ID'}</div>
+                <div class="text-xs font-bold text-[#1A1614] truncate">${u.name || '—'}</div>
+                <div class="text-[10px] text-[#7A6F68] mt-0.5">${u.memberId || 'No ID'}</div>
             </div>
-            <div class="col-span-3 text-[11px] text-slate-400 truncate">
+            <div class="col-span-3 text-[11px] text-[#6A5F59] truncate">
                 <div>${u.email || '—'}</div>
-                <div class="text-slate-500">${u.phone || '—'}</div>
+                <div class="text-[#7A6F68]">${u.phone || '—'}</div>
             </div>
             <div class="col-span-2">${roleTag}</div>
-            <div class="col-span-2 text-[10px] text-slate-400 truncate">${u.plan || 'No plan'}</div>
+            <div class="col-span-2 text-[10px] text-[#6A5F59] truncate">${u.plan || 'No plan'}</div>
             <div class="col-span-2">${actions}</div>
         </div>`;
     }).join('');
@@ -859,10 +859,10 @@ function renderAdminCoupons() {
         <div class="flex items-center justify-between p-3 rounded-xl bg-brand-dark border border-brand-border">
             <div>
                 <span class="font-mono font-bold text-amber-400 text-xs tracking-wider">${c.code}</span>
-                <span class="text-[11px] text-slate-300 ml-2">(${c.type === 'percent' ? c.value + '%' : '₹' + c.value} OFF)</span>
-                <p class="text-[10px] text-slate-500">${c.desc || 'Promotional coupon'}</p>
+                <span class="text-[11px] text-[#3D3530] ml-2">(${c.type === 'percent' ? c.value + '%' : '₹' + c.value} OFF)</span>
+                <p class="text-[10px] text-[#7A6F68]">${c.desc || 'Promotional coupon'}</p>
             </div>
-            <button onclick="deleteAdminCoupon('${c.code}')" class="p-1.5 text-slate-400 hover:text-red-400 rounded-lg hover:bg-brand-surface transition" title="Delete">
+            <button onclick="deleteAdminCoupon('${c.code}')" class="p-1.5 text-[#6A5F59] hover:text-red-400 rounded-lg hover:bg-brand-surface transition" title="Delete">
                 <i data-lucide="trash-2" class="w-4 h-4"></i>
             </button>
         </div>
@@ -908,11 +908,11 @@ function renderAdminOrders() {
     tbody.innerHTML = appState.orders.map(order => `
         <tr class="hover:bg-brand-dark/50 transition">
             <td class="p-3 font-mono font-bold text-brand-volt">${order.id}</td>
-            <td class="p-3 font-semibold text-white">${order.name}</td>
-            <td class="p-3 text-slate-400">${order.phone}</td>
+            <td class="p-3 font-semibold text-[#1A1614]">${order.name}</td>
+            <td class="p-3 text-[#6A5F59]">${order.phone}</td>
             <td class="p-3 text-brand-accent">${order.plan}</td>
-            <td class="p-3 font-bold text-white">₹${order.amount.toLocaleString('en-IN')}</td>
-            <td class="p-3 text-slate-300">${order.method}</td>
+            <td class="p-3 font-bold text-[#1A1614]">₹${order.amount.toLocaleString('en-IN')}</td>
+            <td class="p-3 text-[#3D3530]">${order.method}</td>
             <td class="p-3">
                 <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${order.status.includes('Paid') ? 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20' : 'bg-amber-500/10 text-amber-400 border border-amber-500/20'}">
                     ${order.status}
@@ -1159,16 +1159,16 @@ function initSchedule(period) {
             <div>
                 <div class="flex items-center justify-between text-xs mb-2">
                     <span class="font-bold text-brand-volt">${item.time}</span>
-                    <span class="px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 text-[10px] font-semibold">${item.intensity} Intensity</span>
+                    <span class="px-2 py-0.5 rounded-full bg-[#E5DDD2] text-[#3D3530] text-[10px] font-semibold">${item.intensity} Intensity</span>
                 </div>
-                <h4 class="text-base font-extrabold text-white">${item.title}</h4>
-                <div class="text-xs text-slate-400 mt-1 flex items-center gap-1.5">
-                    <span>Mentor: <strong class="text-slate-200">${item.coach}</strong></span>
+                <h4 class="text-base font-extrabold text-[#1A1614]">${item.title}</h4>
+                <div class="text-xs text-[#6A5F59] mt-1 flex items-center gap-1.5">
+                    <span>Mentor: <strong class="text-[#2D2622]">${item.coach}</strong></span>
                 </div>
             </div>
             <div class="pt-3 border-t border-brand-border/60 flex items-center justify-between">
                 <span class="text-[11px] text-emerald-400 font-bold">${item.slots}</span>
-                <button onclick="openVipModal()" class="px-3 py-1.5 bg-brand-card hover:bg-brand-volt hover:text-black rounded-lg text-xs font-bold transition">
+                <button onclick="openVipModal()" class="px-3 py-1.5 bg-brand-card hover:bg-brand-volt hover:text-[#EFEAE2] rounded-lg text-xs font-bold transition">
                     Reserve
                 </button>
             </div>
@@ -1181,11 +1181,11 @@ function filterSchedule(period) {
     const btnEvening = document.getElementById('schBtnEvening');
 
     if (period === 'morning') {
-        btnMorning.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-volt text-black';
-        btnEvening.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-300 border border-brand-border';
+        btnMorning.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-volt text-[#EFEAE2]';
+        btnEvening.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-[#3D3530] border border-brand-border';
     } else {
-        btnEvening.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-volt text-black';
-        btnMorning.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-300 border border-brand-border';
+        btnEvening.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-volt text-[#EFEAE2]';
+        btnMorning.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-[#3D3530] border border-brand-border';
     }
 
     initSchedule(period);
@@ -1216,7 +1216,7 @@ function toggleFaq(index) {
 // ==================== TOAST NOTIFICATION SYSTEM ====================
 function showNotification(text) {
     const toast = document.createElement('div');
-    toast.className = 'fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-brand-surface border border-brand-volt text-white px-5 py-3 rounded-2xl shadow-2xl flex items-center gap-3 text-xs font-bold animate-bounce';
+    toast.className = 'fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-brand-surface border border-brand-volt text-[#1A1614] px-5 py-3 rounded-2xl shadow-2xl flex items-center gap-3 text-xs font-bold animate-bounce';
     toast.innerHTML = `<span class="w-2.5 h-2.5 rounded-full bg-brand-volt"></span><span>${text}</span>`;
     document.body.appendChild(toast);
 
