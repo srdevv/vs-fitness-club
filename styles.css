@@ -1,11 +1,11 @@
-/* VS FITNESS CLUB - BONE & OXBLOOD EDITORIAL HIGH-FASHION THEME */
+/* VS FITNESS CLUB - OBSIDIAN & BRUSHED BRASS ARCHITECTURAL THEME */
 
 /* Prevent horizontal overflow on all devices while preserving sticky header */
 html, body {
     overflow-x: clip;
     max-width: 100%;
-    background-color: #EFEAE2;
-    color: #1A1614;
+    background-color: #141311;
+    color: #EDE8DF;
 }
 
 @supports not (overflow-x: clip) {
@@ -24,73 +24,58 @@ html, body {
     }
 }
 
-/* Editorial Bone & Oxblood Selection */
+/* Selection */
 ::selection {
-    background-color: #6E1F2B;
-    color: #EFEAE2;
+    background-color: #B8925A;
+    color: #141311;
 }
 
-/* Custom Editorial Scrollbar */
+/* Custom Architectural Scrollbar */
 ::-webkit-scrollbar {
     width: 8px;
 }
 ::-webkit-scrollbar-track {
-    background: #EFEAE2;
+    background: #141311;
 }
 ::-webkit-scrollbar-thumb {
-    background: #C8BFB2;
-    border-radius: 4px;
+    background: #2E2B26;
+    border-radius: 2px;
 }
 ::-webkit-scrollbar-thumb:hover {
-    background: #6E1F2B;
+    background: #B8925A;
 }
 
-/* Editorial Atmospheric Gradients */
-.editorial-hero-bg {
-    background: radial-gradient(90% 70% at 15% 15%, rgba(110, 31, 43, 0.08) 0%, rgba(239, 234, 226, 0) 60%),
-                radial-gradient(75% 65% at 85% 80%, rgba(158, 52, 67, 0.07) 0%, rgba(239, 234, 226, 0) 60%),
-                linear-gradient(180deg, #EFEAE2 0%, #E9E2D7 100%);
-}
-
-.oxblood-gradient {
-    background: linear-gradient(135deg, #6E1F2B 0%, #962E3E 55%, #4A121B 100%);
-}
-
-/* Glowing Oxblood & Bone Accents */
+/* Subtle Brass & Obsidian Elevation */
 .glow-volt {
-    box-shadow: 0 12px 30px -8px rgba(110, 31, 43, 0.28);
+    box-shadow: 0 12px 32px -8px rgba(184, 146, 90, 0.22);
 }
 
 .glow-accent {
-    box-shadow: 0 12px 30px -8px rgba(26, 22, 20, 0.18);
+    box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.45);
 }
 
-/* Universal Button Hover Animation (Every button on the site) */
+/* Universal Button Hover Animation (Sharp 2-4px corners + tactile lift + brass sheen) */
 button,
-a[class*="rounded-xl"],
-a[class*="rounded-full"] {
+a[class*="rounded"] {
     position: relative;
     transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
                 box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-                background-color 0.25s ease,
-                border-color 0.25s ease,
-                color 0.25s ease,
-                filter 0.25s ease;
+                background-color 0.22s ease,
+                border-color 0.22s ease,
+                color 0.22s ease;
     will-change: transform;
 }
 
 button:not(:disabled):hover,
-a[class*="rounded-xl"]:hover,
-a[class*="rounded-full"]:hover {
+a[class*="rounded"]:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 22px -6px rgba(110, 31, 43, 0.24);
+    box-shadow: 0 10px 24px -6px rgba(184, 146, 90, 0.26);
 }
 
 button:not(:disabled):active,
-a[class*="rounded-xl"]:active,
-a[class*="rounded-full"]:active {
+a[class*="rounded"]:active {
     transform: translateY(0) scale(0.97);
-    box-shadow: 0 4px 10px -4px rgba(110, 31, 43, 0.2);
+    box-shadow: 0 4px 10px -4px rgba(184, 146, 90, 0.18);
 }
 
 /* Keep fixed/close buttons aligned on hover without shifting position off-anchor */
@@ -117,28 +102,18 @@ button[aria-label="Close Toast"]:hover {
     transition: none;
 }
 
-/* Shimmer animation for urgency */
-@keyframes shimmer {
-    0% { background-position: -200% 0; }
-    100% { background-position: 200% 0; }
-}
-
-.shimmer-badge {
-    background: linear-gradient(90deg, rgba(110, 31, 43, 0.08) 0%, rgba(110, 31, 43, 0.24) 50%, rgba(110, 31, 43, 0.08) 100%);
-    background-size: 200% 100%;
-    animation: shimmer 3s infinite linear;
-}
-
-/* Luxury Editorial Program Cards */
+/* Flat Architectural Program Cards (No Gradients) */
 .program-card {
-    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.3s ease,
+                box-shadow 0.35s ease;
     position: relative;
-    background: linear-gradient(160deg, #FAF8F4 0%, #EFEAE2 100%);
+    background-color: #141311;
 }
 
 .program-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 22px 44px -14px rgba(110, 31, 43, 0.22), 0 0 0 1px rgba(110, 31, 43, 0.65);
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 0 1px #B8925A;
 }
 
 .program-card::after {
@@ -147,12 +122,12 @@ button[aria-label="Close Toast"]:hover {
     top: 0;
     left: 0;
     right: 0;
-    height: 3px;
-    background: linear-gradient(90deg, #6E1F2B, #A43848, #1A1614);
+    height: 2px;
+    background-color: #B8925A;
     opacity: 0;
     transform: scaleX(0);
     transform-origin: center;
-    transition: all 0.4s ease;
+    transition: transform 0.35s ease, opacity 0.35s ease;
 }
 
 .program-card:hover::after {
@@ -160,10 +135,10 @@ button[aria-label="Close Toast"]:hover {
     transform: scaleX(1);
 }
 
-/* Clean Nav Pills */
+/* Clean Nav Links with Thin Brass Underline */
 .nav-link-pill {
     position: relative;
-    transition: all 0.25s ease;
+    transition: color 0.25s ease;
 }
 
 .nav-link-pill::after {
@@ -172,10 +147,9 @@ button[aria-label="Close Toast"]:hover {
     bottom: -2px;
     left: 50%;
     transform: translateX(-50%) scaleX(0);
-    width: 20px;
-    height: 2px;
-    background: #6E1F2B;
-    border-radius: 9999px;
+    width: 18px;
+    height: 1px;
+    background-color: #B8925A;
     transition: transform 0.25s ease, opacity 0.25s ease;
     opacity: 0;
 }
